@@ -1,14 +1,32 @@
 {
-  "updated": "2026-11-28T06:02:15.022302+00:00",
+  "updated": "2026-11-29T05:19:48.264830+00:00",
   "teams": {
     "manutd": {
       "name": "マンチェスター・U",
       "articles": [
         {
+          "title": "Manchester United 1999 Tactics: How Ferguson’s Treble Side Really Played",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54S0NmRVVINkVkVGhPWEpWSFFyUURRdHQ0QVpHZlI1NXJPZHhxWDJXQk5uVlZMQk1rMEFWMndSU3hnRnp5cTZuRUFxM1ZKVzFzeFEtYkdmYnV3aVlWNG5YSnNVR1hpekJpel8zcEplTWd6WnNkMnU4SWFLcw?oc=5",
+          "source": "The False 9",
+          "date": "2026-11-28T15:53:13+00:00"
+        },
+        {
+          "title": "Manchester United vs Brentford Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3hNU0JvbDlVTjFaVXZrY3NBZ1NhMTZiVk13dG9pcXQ2VzUzQkFfV3ktaFIwQ1hzbUZDdFVRMU1HM1VQQldaQWdlZmluSHU1TmZ2blVoaFh1c0d1NmJRbkdYNVZQd1NLNGp6dXBHc2FrM0VkQ1pUcEhaVUZiUTg0WFFkWHhOazVIUF9BajBpRWFxd293UTVFRGcwR1h1QktGLWJJcjVzUkY4N0pnaHA3dm5Lb3NQOUk2Y1g4RnpvV0xQMElER1laZUVfWmpIbWZidC1lRmc4ckPSAd4BQVVfeXFMT1NBb1Z5clI4dGpWLUdvUDlkT1FGbFl2Y19INjFBSGw5b3RnT3hNTTNqUGFOWnlYYnllRGhkbUR2RG9kb3dYOXd1SGJlYjNvdGhzOEtTNW9OdTM3cmttSEdMTDFOdFZSNW8zQUlScmEzT19uSlVacWVFSWF0NWZoZUt6VURwd0xfOE1HRDVHb0VraGp4akZGMkRVQ1VYZTFDcHBDa0JiVmZYTGpGMnhVNTlUVk9EMDAzVldhNTV5bHFOMGFwX3F1UzZZMW5pU1NXcXE2a3QtM3lrRndJYlVn?oc=5",
+          "source": "TheHardTackle.com",
+          "date": "2026-11-28T10:16:36+00:00"
+        },
+        {
           "title": "「リスクを冒す必要があった！」ブルーノ・フェルナンデス、マンチェスター・ユナイテッドのリスボンでの反撃を生んだハーフタイムの戦術変更を明かす",
           "url": "https://news.google.com/rss/articles/CBMi4gdBVV95cUxORW0tY01UcUJPZHNOcFlOb0o5RjRkSEtmRVRXdDhiNDJjNWJVSHI4NDcteTctU0hkU01hWEplWkhsLXpsWmxMeHIzU292Y0VZNjdxcElMUHZyaHZGOFN3UWR5d2dqUHJWbTV3OGdaYkgtdE5zc1lNVXkzU0taYkhicFhqaWdzbFZjdFZvNmpzREhlVkFiM3dYS29iSnhjNXNqcm9hWXI5LVRRUUdJRWliRHlpMldZOElwbUN6UVduNElTaEFXLTlEZmk2WEp3amM0Q1d3NURzckdFYm1kWEZDdlVXRl9WQURQQXdOUlpVMGJFd3plOVhuOXdXT1VySHFScVpkTjNtVmxvczBkaFdlRmtVbTRTdEJEY09PTTVWd3czdkdMQm9MS29uZFQtclBhbDkweVV4Nlh1ZHRUX1pwSlAyNXNJdUlINGFnQm9CVUdCWlowejh3V2lYTWI0SFRaSlFfM1BLcW9kdjljZXBPVW5uQ2N4bDc0aDJZZG1QZFRwYUZKVFljcElDRS1vaXNOMG9ZX1hPRmVLN21xdndudXBLQ21yZElOR0lEVWQ3RW0xM3FWckk2a0tURU56eUFXSnE4WlJrV0xqVWhyVm1Oby0zR3dSVk1vVEtTOGUxQVBydEYxT2Z4elFWcU56aTNQbXJveWlRSHpRZHZ2dUxyV0huUnVFTjhiNHVDNkxOU1dMVmtPX1E5bVVDaXdNajUyMThvcDRNbHVEUjRXSnR1RXRNYUdxWmRsbFdMMF9oT1NLejY3U1FWYjdRRVFNcEJSVy04QWJmQWVZbkhOSGpGSTUxSkZtems1b2N3b091QzBKWlduVmowb21Kdy1sZFFfX1F1b1ZQVmVqMEZ3aGl0YXozalVFemZWTnRIVXF1WEx5dUsyTDhRN3NLaFNOZG9xakVZZG9sOWxTSGdLUDJSRDFNdGk3T01BNWs4TDJXcGRfUm1XTmoyVEJ3M1hDM0hhVk02VEhnQUtPOHZNektyYzZiN05IT2pEdUtyNWtwQzUtN21kM0I1OG1RSURDdURlblFteXdKVlFIN1dfSV9QeWlNczlwMUdORlhPWVlBNjVEOFNTOUdCRVdvcmdlSjk2ZUU0UmdydUNJY3VGQUFudGpaaGF0OXo5R1pyNFlMMVhPcUVneVM1LWFqRjgzOVJ0dTFQUkoxR2pKNzBQd2dQdm00SkM2RHdMRmVsRTFSaU1LZnFXODBxRjctcTYta0hhUjhKeERMbDdmNnMwX2RzTE1iaThMeGQ5Wlg5bVRrakNHS005S0VoUnhBNmhLRTIxZ1RCNkQ3NVZYTWxkTDZxSnVR?oc=5",
           "source": "Goal.com",
           "date": "2026-11-26T05:09:20+00:00"
+        },
+        {
+          "title": "'We needed to take that risk!' - Bruno Fernandes reveals half-time tactical switch behind Manchester United's Lisbon turnaround",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORFFpYVdKaW93Nk4wZG5LWEQ0ZndNLTRXZVdfQjJDcVZpTDBoSDdrOVlfM0ItaXQ5WnpZemI0RS16YnNpcHdTV3ZraXduRnJnMmxLeVBkc2JNczJhbXV6OXlnYVpUaFJWTDd4NVJwU1JiYjg5d3FjRnBncXZxTU53cGpfbkJKVmlqSy1nX3RMYlE4YWI2RWc?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-11-26T05:01:00+00:00"
         },
         {
           "title": "Fonseca Questions Manchester United Tactical Approach Before Sporting Clash",
@@ -131,16 +149,16 @@
           "date": "2026-11-20T14:19:29+00:00"
         },
         {
-          "title": "マンU、ポチェッティーノ監督初練習がドローンで流出…リバプール戦前に戦術露出",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYcFZJS0daTXVmMF8xTElQejRKeklDOExjaFdZOC1OTkc4azFycEdMZG5wRWVCeGJORG95QVQyOVpQSXphSkpVcHAtVE9TTl94M0k0RmZFVEJVTnlVakNmXzBRS3NVRDQwREFRRWNCVmNhMklHaWZkV1FNMlBNTmM?oc=5",
-          "source": "조선일보",
-          "date": "2026-11-20T12:08:00+00:00"
-        },
-        {
           "title": "Man United chaos as pre-Liverpool training leaked – tactics exposed?",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGJtYjltcjVHZ3dJeU5hc1JCLWxnTE5pX09uUG5IVmxUOUtYSGVRZ19rVjZxLUdPekdQeGFKMkhrQzFpWG1uTEdQa29oMmQ2cHM4NXJoMFI0UVdEUHdtc3lmSnkzTWc0ZElBX3p0OUc1T0h2OHJLTDlWZXdfZjBiN3VrajNGRTNZQWo0OHNqbm9Pc0ZQTUhSdmRnNHdjQmtWc0p5WFVwOA?oc=5",
           "source": "This Is Anfield",
           "date": "2026-11-20T10:23:03+00:00"
+        },
+        {
+          "title": "マンU、ポチェッティーノ監督初練習がドローンで流出…リバプール戦前に戦術露出",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYcFZJS0daTXVmMF8xTElQejRKeklDOExjaFdZOC1OTkc4azFycEdMZG5wRWVCeGJORG95QVQyOVpQSXphSkpVcHAtVE9TTl94M0k0RmZFVEJVTnlVakNmXzBRS3NVRDQwREFRRWNCVmNhMklHaWZkV1FNMlBNTmM?oc=5",
+          "source": "조선일보",
+          "date": "2026-11-20T08:00:00+00:00"
         },
         {
           "title": "Did You Notice: Mauricio Pochettino’s aggressive tactics should map well to ‘The United DNA’",
@@ -149,16 +167,16 @@
           "date": "2026-11-20T08:00:00+00:00"
         },
         {
+          "title": "マンU新監督の初練習がドローンで無断撮影…12分間の映像流出、リバプール戦前に戦術漏洩の懸念",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c29Kb1NnbHF2S1k0NHg2OVVpcGFzVERfQW9MY3huOHZDNmsyd2p2RGZyTzBJZEFiV2lJMXNpRHhTXzRwWDR0VUN2TzE4djhLcFF6eUEwdG5LRmhPWFg5a1BDRk9MSDMtVXRV?oc=5",
+          "source": "ゲキサカ",
+          "date": "2026-11-20T08:00:00+00:00"
+        },
+        {
           "title": "ポチェッティーノ新監督の初練習がドローンで盗撮される…マンU、リヴァプール戦に向けた戦術が流出の危機",
           "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxNX1E2MmREYjR4YWJXM2tSN2F4OF9vMGVsN3JUN2VnQUJwVi1qYU1uSGVFLVRsYUJNVFA4bURfNDc1Ym01VHZmSVlPdGF1X3hkWGp4aVRVUEdndVVxWmFtWndDZXJ2Z29VbzhOb1dBcEM3ZVVvQVhoOGUyMDNMTUM4UVY2X2tldE5OSDJIWFVaTjVPSWZLMkxXdjQ4RUM1WXpmbE1jRWcxbTE3OWE1clJEaGliM1VDY0VUSkR2R0E3MDFkN2dCNjlueEU2WDlhSzIyU3Z0ak9jcFVyUDhaUWpJaFdEYlV1WWM3SnZJaWkyVENPREFHaEhxRUt5SS1oYVBoZUYya3ptQTNpbjJBMDVtd2NoeTU1TFBzaXotYks3ZVFlT3ppOWtiY1JxMnh5N2dpSzU2Y1Bua01PcHN3ZnV1YkVJSEhWSEFOTTQ2NjdhWEo5cWpTLTJwelN0NmZ4UWJPQkFscUl5OXkyWUlWTzM0Vjl6UG9uSW4wNmdob0tQN1pMeC1EYWRJdG9aTERSRWljUDRHc3Vvd0ZqSFVlUFp2OW8wZXpwMm1EUmxhN0NuNTBFUWtOaktuTUZzeWVhRXlvd2lvZ25LR0ktUmJkcHZxUEZrb2tOUEFfeDU3SXB0SWRfY1ViQnlrMGJvR2hqSXFPdFpmNk4zV1ZkWjRudEt6d3NxVmhETUZZNmZlUnp3S1dIeUlCcEdDUExqRGI1UDdnU3BuWjU5Umt2c2hPdk9iQ2NDTWxlTUkxSkxuTkRTRTcwaHYyeHJOQmNLbUtmVkQ3RjJNQnRJcjRzbTVmMWRtblBPenBGMVliZFkteFVWengtWUpNNjFuNzNXeFVFYUFGRTYzY0twMFpZU2FZOWxuOVJDdmRTaUs1YkFhMExR?oc=5",
           "source": "FanPiece",
           "date": "2026-11-20T02:35:04+00:00"
-        },
-        {
-          "title": "マンU新監督の初練習がドローンで無断撮影…12分間の映像流出、リバプール戦前に戦術漏洩の懸念",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c29Kb1NnbHF2S1k0NHg2OVVpcGFzVERfQW9MY3huOHZDNmsyd2p2RGZyTzBJZEFiV2lJMXNpRHhTXzRwWDR0VUN2TzE4djhLcFF6eUEwdG5LRmhPWFg5a1BDRk9MSDMtVXRV?oc=5",
-          "source": "ゲキサカ",
-          "date": "2026-11-20T01:26:00+00:00"
         },
         {
           "title": "Pochettino drops big tactics hint in first interview as Man Utd manager",
@@ -584,24 +602,6 @@
           "title": "コモ対マンチェスター・ユナイテッドの戦術分析：パスが試合を操り、ファブレガスがキャリックを圧倒",
           "url": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxNMkVkeVFoOUFTSHFxcWtLaEZiSDNMMnNvUEJ1TDdTN0pGYmFMaXlaN3JwRTBmYU9uZ1ZsYmE1WGpKeXFnTk1qWWRyb2cwUFF0M2VzNy02NHkxU1g1bjNHbmQtc1J5T3RGOFh4eEhiVkdBWlBvV2xJUXBMSTdFNndZMkV3QU1IbDQ0Qy1jTmN3Skd4M3YtYVhkRmkwaUdTUmtQekJfS2tmNndqcFNRdFlDNFRaeGw2b2luT3AwTkNwRGZJN0hPWVVwUXFhYUxkZzROQktDbWlpLWNnS1FYdFdaaTVJU3luVmxwM1ZNVVZzTVVnMFBqb1g4VjN2RUQza2JXS0FaVkY5eW02dC1WdmhORVZNNW80SlBBSU5ISW0ycFFPb3RDVXRJUHZCNktKQldMa0l0dW9lN1JDblZpY3VwZmcwVmVISE5BTExLNW52QzFCMGR3Qzh4MjlDbGFJWDJ4Smp5Ym1OdDhIdkduMGZ0cE4wamNCUlVTOXlUc29iLTR4VmpaMVFMaF91d3dzYmRqRm1WYzAxYTFFV0RmYlFON3hMUDlrb28tRU1LV2JxQkdhT2g1UUtMaVRfLTNaYTMzYmdsNndCanFMY05lcEJnRlZYa1JPc2pENnVQeVFTaFhQdUhpcWh4SUlFX2JPVkY0OHB2NlNDUW1Uck00MlJGMHFtZUw5YVVkZnFnclR0Wk41NXI5Vlp5ektMQ0xBb293bjFfU3ljWGRoNWFpdVJPUnd6VldKeTZLOHcyX0pkVEhWeG5hMTJmTnFGRGV4R0xDSkk1ZmhjM0labk8zekRtUWdDQlRPRGtxdUZzbGpfMXItbGM3QzQ4SUEyVmliX2RrbGNaQnQ1UzJoUnpLZW1kWWY5aEJQaUFoci1YZTU3cVI2U05wNURuaWMwQzZfdC1Gd1ZYcGpvMjBRWU9va0t6c1Y2NWlvZGFpZXdDYkR6X2g2LVZfcmM4bURjcXl2RHlxbVdFcA?oc=5",
           "source": "Goal.com",
-          "date": "2026-10-21T07:00:00+00:00"
-        },
-        {
-          "title": "「勇敢さが足りない！」ブルーノ・フェルナンデス、マンチェスター・ユナイテッドがコモに屈辱的な敗北を喫した後、マイケル・キャリックの戦術に疑問",
-          "url": "https://news.google.com/rss/articles/CBMijwdBVV95cUxQd1luTHVxdlV4Vk9rUVZ1MEVZa1hrSnV6Tjd0UEMwNUp5NldIQWRFLU80NjJOYmtTaDlRZkdPNlo1OHZBcDZWMnlrSWJLMno0VzBPaTEyQXdoRTA4dDBaYmJMQkxfc1RoZlpKZWlUbGR2M0dtTUJ4TGJKOWJ1WUU2dDlMbm9jWmM3QXhsLXRpUDlkTF9DbFBNcUN4V2tLYmR1OEpaYmFzV1U4VXNlRC1HNDZvdnhBWjh4Q2RQM21lWVNsdkxVOG04SVVGNnNWUThXalJkRURQRVpPai1vYkszTDhZd0FlLUZlQXN1TzFvdnhKWFEtOTRWLWFUbWthQURaTFdEVk1OV1FPMmJHT181Y0xtcEdCbFZNclZfY3E3cGxwNHBuM0dyRURld1ZJSXpWbGVWbVlHdzExWGprVkoyOHpLN3lBV1cyRVZzRkhNRFhmUzQ4aDFQbUE3MDNHOER5WmhEclMySUR1dnQwSDl4eUVHdGYxWW1taVB1M1pURGo2elU4R0tTdUZkVWZlOVRxQ0g2NFlvWDlNUVlpWlBJd1E5bzdjMUVSam9FdExkUjdzcGh2dk01TldTN0F2UHJ3RmNTc0Y3NHhOZnBSZmlRUUVTelVTSE12U2dXeXo1SjNDT1Z1ZG5TREEyWFpOUThxc3ZNWlJWVFVEY1lWbkhWZ3ExVGl2a0JGVEhSS1RtZVB1YzNYN0hWblljY091ckhiN0t3clpEaEdVaUt2a3RSVTQ3LW9LMjI1TlBHYVJnd3d6OW52eTFqZEpDaG9sUlRpeWZXbWJ3dXo1enFWZTdzcGtMZ3BYTlJvcnlNUHdlTXphOTVYbjBPdHp6aVF5QW81TkZUOXdQRlA2ZGhpelRlNDV2dTJ1SUItc3Q1dmRncDBIRkpHYktlWGp5TWstemVfckVfRVI5ZXhYc1AtUjBXLTd5RnpsMjROTFV5SlhxWDhwUVotMEZmaFIzWFlqYnVXVks1Y1dKQ1JVUDAxNlBiVl84NGs3YlJ3cDFtcTViQ21tSmI3Y1JOYUdGS2J4VjNzd0h4OE10VTJBSWF3VkNSUDJpbWw0MXQ5Z3ZpQWxtaThiS09SWm8wTk1mMDJ4d0hfS1dPWHdxSFppQ2ZVWmRCSExtZ1V3V3NGazR6QlNqQ0YzMGNhWGQ3TXhvb2kza0l1ckZTcnZMYVFUckc1Tzd6WkJTV1dBNV91VXZjSXNrMA?oc=5",
-          "source": "Goal.com",
-          "date": "2026-10-21T07:00:00+00:00"
-        },
-        {
-          "title": "‘Angry’ Carrick on the brink as Fernandes hits out at Manchester United tactics",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY05Ebkg1aE55WHpQMHhIUEpOWkhPN1RwXzhUZ1JkYzVUUTYtcDN1VE9KaVBHZGpLcnJaU1lnTWhsZklFRzQ0d3gxOWxPcERLU01OZmp0dmczRF9WWWU3YzNRWllvcXExNE1Ebi15R0dHNm9WMGxvUGhva09DcDRjZHlIMEZ1emRna0wwalItTFBQakVyVENFYlRUSEZmZEZWeF9lQ1l5UjhZbDIyeXBwazFvYmdYcklNNFp6Uw?oc=5",
-          "source": "The Guardian",
-          "date": "2026-10-21T07:00:00+00:00"
-        },
-        {
-          "title": "Man United captain Fernandes slams Carrick’s tactics after Como hammering",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR2dNLXZHQnhQUU5jYm5VUmw5VjQtUHp1MkpyakxjcUdNQXpPS2t5cVJ2TjVFY3l1a2I2MXVjLV9nbnlmRzhNSzFBSDJvTDZaNExKVDJyZlAzRVhxVUZ0bTR5WDdIYU9zYXZpd0UyX0ZNVWllVVlxbm43OGdGd3dqZ0RGNnR3YjFQUHRhNXFNLW9DWHlLREhKWDNTOGxMNUZ2WThCT29VSWREdHZ0RFB5elJKQWdsR2PSAbwBQVVfeXFMTVQ2ajg0Y2ctTHc1MEI3Zm4yV1BIRlNGRkxLRlVtN2NfMFQtR2lmT2pWc3h0LUtlQkNKaTE5TVhwWEpPdk9OSWcxc2NKbnR0MVVIQkpFaGFNS0daOFJ6Z3N2QVJBWDR0UnZqQ1FwRmoySFRHVGI1UHJlRGNpTjZMelluNURaZkNLMnFvelVfSEVubUJhdk9OSWM5TVR2Q1pDYUpLM2VjRW9WemozaDJJNWVzRHJrNTZTNlRyVFM?oc=5",
-          "source": "Al Jazeera",
           "date": "2026-10-21T07:00:00+00:00"
         }
       ]
