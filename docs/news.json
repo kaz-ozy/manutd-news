@@ -1,14 +1,546 @@
 {
-  "updated": "2026-12-22T05:20:42.427696+00:00",
+  "updated": "2026-12-23T04:37:16.421998+00:00",
   "rates": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "JPY_per": {
-      "GBP": 206.64,
-      "EUR": 173.05,
-      "USD": 161.62
+      "GBP": 206.72,
+      "EUR": 172.84,
+      "USD": 161.68
     }
   },
   "articles": [
+    {
+      "title": "ロシアがUEFA脱退とアジアサッカー連盟移籍を再検討か…… スポーツ相が異例の提案「そろそろアジアへの移行を考える時」",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZ0FNN21EZlRqUWRsSzlrZm5yeU1mTTVrNjBudHNWTW5mZFpvUlN3MG5SdFJJMVNnYk1DTU5aYURZbHNDR2R4SkMzV2pMbkpJX2M5M0VaaEhyWEd1cFhweWozeTNqLXo3M2k0N3NaTHJiMWEtNEFXdE1tTkdJS0U?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-23T04:30:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "ポチェッティーノ監督は、3人のスター選手が低賃金を理由に​​マンチェスター・ユナイテッドへの加入を拒否したことに衝撃を受けた。誰を獲得するのかはまだ不明だ。",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbTVaVm5ZNndpa3VqOThhTGZEdHg1SndWV1BxbklGSFRkYVppd1ZpN1MwbFU1cWE3RWFORjBILVR6MUFMLWdVbVlzQU1YVmZmUXIyWWxEQ0ktZVYwMURDUmlRY3VrbENLOXdwQ1A1dldpcHFQbWVRVWt2SHhPaTN6aDVvWHk0RzFob0JodHUzN2Fzb1NMaExTdEszQ0NqNWVIYWJqWFFHZDNCNEdTbFBCSWNlVQ?oc=5",
+      "source": "Vietnam.vn",
+      "date": "2026-12-23T03:24:37+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man United transfer news: 'Competition' for £40m forward as two clubs circle for Mauricio Pochettino January target",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcVdUcFJoWlJUSUpzX0syelI0ZGFPOXZUdG4zTl9WZi1sSW5GZnh2RUtQMTJ1M29DT3oyUkxYV1lrOG80aWtjbWZLMWJydUNoV2pyUk1FcVlvdTFGTUVLbHFhazMwWkdTR2VGcXpreTJmQnROYmRkS1dnb2dmVDRNWnRDY0c4NWN3Y2dJSzN1WldiZFdtbFp1X2RFNVRRNWd2TmVNZURYOU1rYzNvV1ZIeEM3S1U2Q0FKTmdOQ3BsR1NGLV9keWU1M2JYbnpYdE8xMWZCX1k1dFpvNzdHcGdULUJR?oc=5",
+      "source": "Sports Mole",
+      "date": "2026-12-23T01:59:53+00:00",
+      "price_jpy": "約83億円"
+    },
+    {
+      "title": "Transfer news LIVE: Neymar commits Santos future as Bayern Munich eye Phil Foden",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUi1OdlVxa0ZoUnhfU014cGdoTlZqTEdMdG1KNEZpX1pLSG9jc0JrekJhSzJ5YzVrTXVLVmxjZmNfRDdTbFhSbkNMTmxnQUJtYkExbHlzVHBmY1JmMDRvVlNiUkVCMm9ydXBoZHRJbXduZUwxVDFRRWtiWEFQVldybzlhVTJHZzVFemtDNVJwUHRENjFZdkdOSS02N0wwOVhhYjd2aGowWWxESEtGMFJoWFgzUVNfaXJGSUFJYjRQWG5rOFdo?oc=5",
+      "source": "Transfermarkt",
+      "date": "2026-12-23T01:27:31+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "アーセナル｜選手一覧（メンバー）・成績・移籍情報・基本フォーメーション【2026/27】",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ndUdqWl9hdjhWUWpmYVRoNl8xcTdsaWFUUzJyRUtGTl9TNHRPNzVSc2NacU4zQ3padVJIYnFjSFhVWW9yZXFldWEwVFNOSWktR0pnS2tTVktBN1R1VVI1akRDbw?oc=5",
+      "source": "フットボールチャンネル",
+      "date": "2026-12-23T01:09:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUjRISS0zOGlXT1FjTndOZ0dCMlkwSl9jN3VHNVV0YUxUZ1BjR3hVOE5zaWJrTG02XzlYa2R0aU5CLS1DdXhvcDE1RFNDS1BCQmt5UWF4ekMwa1BxRElaaW03clNFQnZJb2c2VGdCbU1fcm5Zem9fMFhSbnJrY1l4azYzYVdhNmdKNFQ3aFppV3RMUDRXN2FjZXVzNFFhQU1aUU9OZUktZlVZbGo5MGJyRXkxQVVpSjVXR3AtYTFtdVBMSkFvUWNWLU5FSllac1lhXzhUSGVVaGI1OG9ZOE1idV9sdkdjeDBXeXNz?oc=5",
+      "source": "Sky Sports",
+      "date": "2026-12-23T01:07:38+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd transfer blow as January deal ruled out: ‘Now is not the time’",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1I4bVV4b2dGWl9MbElwTkI3amR0cjFxNktnM0V1a05ZQklGQ280TThaQXpJV080OXlrZTAwRkdhMHlBdm9qRHNhdWdybEJXZUxNTThUNmRfSll2NmpkNFpscUlZc1hkQTJrYl9OejNlcDVGalYzOFlnVENhQTFPYVBySExmWlRucU9TNU9yLUd5X1cxRXpj?oc=5",
+      "source": "London Evening Standard",
+      "date": "2026-12-23T00:24:09+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "降格の危機に瀕していたマンチェスター・ユナイテッドは、20ゴールを挙げたストライカーを獲得した。",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSzdVR1d0VXV4dlFpZzJUZlFnMk5yUXFqbDlqRnpOSERNczVGby1OU2Q1cW9maWpYeUpuNXpuNlE2YjlYSTNYSWRPbzZSWHNkMHNNLVc1QnUyYnpGbW1teTV0SFNUdlhNaGFnRzB6ODZUcUtSRkxNcDd6QUdjMlJHUnZ5OU5FZw?oc=5",
+      "source": "Vietnam.vn",
+      "date": "2026-12-22T23:46:05+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWhhR0t2clZPbmRRZGs2SzNiSzl1V1FkcTE2NkE2Z0ZxaVVpRGFhQ1pYbGNFZkxheTBGYVgtS2JVTm1VRXAwa2RrZ25SNnlLOVBIUUZ3QmdFZTVZbzRMcGZsVEItd2VEczhZNzFiWkZiOWlRN0lLLTdFaU1ySkg5cDJKNXdtUGF3c1JCNmhSY0JUVHhKT3BVZVhpTnkwU2E5T1pGdF9pR0hkU2V2OGRBZEFMLWVuVkZpTXFqb3R5eGFtTEM2VEY4?oc=5",
+      "source": "Sky Sports",
+      "date": "2026-12-22T22:44:54+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man United transfer news LIVE: Mauricio Pochettino issues demand as five stars up for sale",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0NjUlpTcTA1bl82djBCX19aX3ZTRDl1UmJ6ZFRGTkZNWWhPY2VLT094MGcyNTN2akc5dGRfNmJlVUVsblc4b05zUldPWVRKeFFULVBYZEpsZDVVNHVyeldNV2ZFY3RQU1BRV1BZNmdoa3dqRlB2NzVZazBaOVQ0ZXctSGVPVUdlUVJkc185UFdSZThkSmFubzBhYk1fWk9qaEM1SjhMdlkwN3NmUzVjWEJ0eVBYZzctb2c?oc=5",
+      "source": "Manchester Evening News",
+      "date": "2026-12-22T22:42:41+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Transfer news LIVE: Watkins on Man Utd radar amid relegation nightmare, Arsenal eye £84m move",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcnZORGFYSWN4a1dBc3ptZm0wWkUzZ0Ffc3NwNkI3Q1BKMGVFUHZNc3N6SEg3U05ZTXd4UnVHRExsaWR4cUhVMXZTZDNVNEl2Ykl2MVVRYlVJbkJzMmN3VmZlRnM5SFppU25KcmtQYVpINWUzcWRNWFRJWlhGRlFENklfdXhHeTVmbklGcDBNVUFlQ00?oc=5",
+      "source": "The Mirror",
+      "date": "2026-12-22T22:16:25+00:00",
+      "price_jpy": "約174億円"
+    },
+    {
+      "title": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcE5wSm5Bc2dhOGRIdml1alZvcFVocFFlYVY5VUpWNGRhdjBmZjBOUzRqenNsRS1kQVF2OWFYRFNteTlEQ0xnYTVQQnpBaUFZdktER0hoS01jYTVkcFN2YnBpWENCcWVfVXRCWlFEZlN6U2ZSVkFrS0g0U2ZmZjNtSUpDNTVjeU9EZEg0ZEUxZ0J3bGw2T1I4cWxXM3N6ZldUblhSa0VUTTQ1RGpWLVZ2RkZQVGk?oc=5",
+      "source": "Manchester Evening News",
+      "date": "2026-12-22T22:15:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "マレンの値札は8,000万ポンドと報道──セリエA14試合14ゴールのFWにスパーズも関心、ローマは「売りたくない」、夏の獲得額は2,200万ポンド",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdS1tWDB6SlJjdkpsdXNHdjRJRGlIMDRQOFFVaUNmY0N6TWNjZEYzZUd5cWlZNEFtYWdvYkx5VnloRDdXRHJxNFJ6QmNnYm1ROTNMV0JBVHVUcEJucTM2ZUpWUldZN2hfOC1ZbGlBRnV6aFVncFNGMXRDTDM1OElabl9xMTdISXp6VHVBeGF1Z1ZFSEs4c0NKYnpzQm9VQQ?oc=5",
+      "source": "スパーズジャパン",
+      "date": "2026-12-22T21:30:00+00:00",
+      "price_jpy": "約165億円"
+    },
+    {
+      "title": "Man Utd January Transfer Window Preview: What is needed - and who has been linked?",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOd3F2WUdJbFNhZllkbkFOWkF1NkhUOWg4NXlRZjRuenc5bk5sWDBKYW5tQ3BWbTVqb2R5OTJyaXJkTFQ0ZkRPc1dyMjQxbkJaQ21sS2pCWVVxSmlZS1g4VV9CSy1mUDdFMkI0OEY3Q1RlOXptQ3ZVQzFRWDl4cEhIWTFQejlKc3NlX29vRlZqN2QyOExKVkc0U2taS2MyZzJ1N1ZLU19BOG54LW02ckd1bklqRW1QUTlYNnNvU0VMOTNfWjZNZ2Z4LW5tdkl1Vmo2Umpzekd5MVRDNXhLOHVUWXRCSjNFTVRkUEktNzdvYjFOZF80MFZpSi1KVm94YWdfb0VWTFl5SS16bWt2NFotenp5YnFzaGNrSUVWcHZ2aG55ekxmNXhxN1NSR093MndxM0dFaDNWbjlmNXRpdGNTOQ?oc=5",
+      "source": "TNT Sports",
+      "date": "2026-12-22T21:30:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd plot transfer spree in relegation fight as shortlist emerges",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU5rbmZxQVRvSGZ0NFlOOUJQbVRfYWZsbzBsQlBFR2hnRTN3bFZXYUVIbFAxRWZSRlZyaFlpUXlkamNuM3ZxMWJ0aTdtYWRPXzNQMXRJdFh0NVdMZS03NjRtTUE0MDZSMHR4NjBEcElUZFljNU9aXzF4MUxPY3VtSVViNEdqRHd0LTQ0WWRwSlNWNHpjTVRwMTZ3?oc=5",
+      "source": "London Evening Standard",
+      "date": "2026-12-22T21:27:50+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd weighing up stunning transfer for Ivan Toney with England World Cup star on shortlist with two other strikers",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMEYtSUFXR1JQM3NsMzhnTVpfWS1LRGJUdC1YWTVGbWpQMl9lVkJIRTlxbkhHbjNSd1lrQm4ySGNEUnpzZ1pHR1JiOEptQlJYSllTeUV3N0xKVDNObGxWbWc4LVo4cVlydFdmMDVHRzU1YTF0d0FpMUM0Mk5RZ192dw?oc=5",
+      "source": "The Sun",
+      "date": "2026-12-22T21:20:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "プレミアリーグ: ワトキンスが1月移籍を否定、マンチェスター・ユナイテッドはイヴァン・トニー獲得を加速",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9paWFobERXSHAtVWpyYXFJcFV0dEFSZ0o2TnN0dDZ3bjRTSFF6WF96MFZnYmhick9yVEVsbkhaMzJrTWpaVUQtcDNYVFhSbkg2aHlwbTJQMA?oc=5",
+      "source": "懂球帝",
+      "date": "2026-12-22T21:01:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "パヴリディスの仲介者がスパーズとユナイテッドに売り込みと報道──26試合27ゴールの28歳はイングランド移籍に前向き、ベンフィカは放出に消極的",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZThlem5NTTRpRmd2N1ppbUNqTGo4Z0I3R2xDU0hhR1BDb0FkZ0ZkZ21LUWFJOTQ2TWN3NDdXY3FTeUZSY3lKbGVPZkF5aVo0ajUzVHUwUGlRTzB4ZE82N0s3ZG10dzdtdy1ZdmtUVVVES1cxMV9WYXctajJmWDVYN2lFZ1VMbEZtQ3pLdlh6SkpCekJuNTlFUg?oc=5",
+      "source": "スパーズジャパン",
+      "date": "2026-12-22T21:00:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Scholes pushes for Man Utd to sign legendary goalscorer after embarrassing Ollie Watkins snub",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUgyUUpPNllHeGxjMUNQaVNKMkFFUllDZkI2M1o0cFZ1M2N6VWlWM0l2VS16TFRJUGFQOHFsQWVMdzZhaFV6dGw4TjZ3M1RyalJtbTFLVzlybTlpY3BlcFdDSk9HaDdqY3ZmYXd3Umc4T0FYT09HSGVmeWlzZHpnek9oVm9mb0RqX29QeTVSSmVqeENuSmpNUjE1TUZ0MUtpVkpyNnVvbFMyZW1UQnFDRVBPWTl3TGxEVWVDV1JNbw?oc=5",
+      "source": "TEAMtalk",
+      "date": "2026-12-22T20:41:43+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man United transfer news: Ivan Toney's eye-watering Al-Ahli wages 'revealed' amid Old Trafford links",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUDFXN012Z21xQWlKcXJCY2JNQ1lTSGo2bjJkbDdXT21fb29qa2xSVGpnRzI1OGx6T0hzT2toUHNNS0tjclBCSWpnYkF1bHVUYm5wTHhSSHZoLXJOVVpNRklXTnk1UFVqUF80S0xBRWZXMUFUUlBUVFhzUFlXbVhYbVRGX2lULVhpbVd4UXFkdmR3TXNkd1RxRlo1RTdWV2lxRmxXU0JnNjlLRkNHNzlHSXo5WGlJTEwyekMwWDlGSUpab1JPTFZNU2s1ci1wSHI2bjRkdFpoTkpqWUdGdTB6TmdWcWlZZw?oc=5",
+      "source": "Sports Mole",
+      "date": "2026-12-22T20:25:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Which striker will Manchester United target in January?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmvgglvew8j9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-22T19:52:12+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd consider move for England striker Toney",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "date": "2026-12-22T19:46:42+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Ivan Toney: Man Utd consider move for Al-Ahli's England striker",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yQVQtOUFzSGh1UFRqRzQ2Ykc3bmVIMHcwVGp2d1Q3SFZBLVZsUkJuTXZFeXdJbmpuYlIxX0p4OGI2cmVOV1V5LWh2b21lSG5UMFNxVWdwUlM0LS00Y1ZnSUNOLW0wTFI4?oc=5",
+      "source": "BBC",
+      "date": "2026-12-22T19:46:42+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Romano reiterates ‘most likely’ move for Man Utd striker ‘unless something crazy happens’",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2RYdTRlMWpIS0FaMHFEZ0xvN3hlX1hkeDFwa1JkRzE4X2ZoTmdLUDUxSUNOalh5bm56TUxrLVpFdy1aWF9hOGdJQkhxSEVDWFlPUjBrTnZObFJWZGdxX2V3WEFCbUpfRkNLeXdtN09STmF0S0pNTjA5UFhhRXYtOEQ3U3drUEJteTBIWlFVejRwSVVB?oc=5",
+      "source": "Football365",
+      "date": "2026-12-22T19:42:19+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd transfer round-up: Ivan Toney’s stance on reported Man Utd interest",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1JZNjZkcENyRU95aVpPSWlaOU9TTmJzNFAtRzJUOGFuRU5jVWJPZlMzRnVNcVR2N2dYaHJTS08zcjFrVFd2dE9KZEVFRGNQVVNqYjFrR3M3SkJxVDdZNG00QjFwUlUxUWhYNnBUNEZMZ2FTY2VHQndGQ3FwSFQwVUlOVGVOMG5oS2ZSQnRtLXFDUGRyb1FaaGVfOFQyQTJKaGRZOE9jbXVzcU1Tb2FnZW04cjFub0EzUWc?oc=5",
+      "source": "United In Focus",
+      "date": "2026-12-22T19:05:32+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeXBuLVN5WVFubVJwTjNHNVViWVZIc1V1ZXpUb1hLeU5VRUFNd1YxNDYzcjdfNzR1ZFIyMlJMQnNmempFQ3FBRmRKWDhWNF92RGZNNXlwb090SnN0OUg4YTdCbEQtQWR4bkpEaVVoeW9LeHBwMXZaaGpocVlBMnNFLXRlRHp4d044MlI4c1ZNOGNHN3lzZHdV?oc=5",
+      "source": "The Mirror",
+      "date": "2026-12-22T18:57:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man United's key figures in January transfer window 'revealed' after Jason Wilcox departure",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORWFQVndPWmNjTUhfOWxFd2RWVHdPUDR3ak9YNmFvSlF3Y1V1MVIxY1VTSXN1LVZKSGZ5ZlM0c3FMa0ZVTzdzTEFoWkN0cjJsYldBaG9sV1BHU3JJNEVKZnlXbVVod0x1NU1pT1REdy1hMWtEcjBrNElCWDh0dFl1VmpSaGlNZWptZldyblVadDNJdUd4dFlsallzaXhFOS1WTHR3QUtkMTlNdmh4UlZLVnlhSHV4bkxXUzdfeEpXM3piNy1zejhQOWw1XzJVMWRlcWVFdENRWHlmVHQ4RUs5TDltbw?oc=5",
+      "source": "Sports Mole",
+      "date": "2026-12-22T18:27:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Sky Sports confirm decision Man Utd just made on hijacking Richarlison transfer to Trabzonspor",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkdoU0FWN1FDVVVyaTFKNGxONTFyV05MbzJLMDUyQzdyY0hzVFVJUWRQUXVnTl9DcGNSUko0YnQxYlF5cXRpOTFsQXJwRTZtRjFwRzd2MndBWEtxdy1GdkdhM0I5cTNEX09PTFZ0VmxEX3BxRWVWUi00U0swMy00R25sMEtRZ1VHc0ZSYUJGS1kzem1oSDBFMFlibV9abEd4bWd3SWttX1NjWjk1M0E?oc=5",
+      "source": "Football365",
+      "date": "2026-12-22T17:58:10+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man United transfer news: Red Devils handed major update in their attempts to sign 24-year-old striker",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaXJST0l4d0pwVHZKX0ZQVUxodnJSSWhfU092RUVzbmowSzJzbk9pSjhVcVA0RHhEQUdtb0R4c3lfN1lIRFBGa2pHMFo3RE5uVGdMb3ZpdU1BN3BONE1GY2tmYXdOUGhuM1YzbWh2cHl5cXpYSWk5VUJFMFMwTlRCZzZJOERhcVRxQzc5Mlc3UERLVlE2a2dXeko5QlZJZWFic2Zubm5zSUtDMVBSTjhGT2R3NmM2RU0wQ0d5MFlZREdTLWdJM0k3TGQtZXpnTThwVzUwRmdEbFBDSVB4WDRDc2F2bUFHNkhV?oc=5",
+      "source": "Sports Mole",
+      "date": "2026-12-22T17:58:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "マンチェスター・ユナイテッドの新たなエース候補にトニー？「移籍に前向き」と報道",
+      "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxPZWFtV0sxaXJ5d0xCUThacGx4VFdfZFFBUE5vVWJqTVp4bERyVXhacElQUGtwSlZmTzZUU2dleHRMYWszdUZTaDlZMWFvWXFjX09oa09fdG9VUmZyNXA5ejg2cUNrT3c1ZEd5Y3NtcGU3cUZ0WVZSMzhRelNxeVZGcUUxWG9vVGJHa3JxTU9GN25ULUl2Z3JrZEJqRWdvSWN2ZTJVWTdseXZmR2ZxVjdCc0pZSjFFVy1acF96RXpmVDdIMUtadnJLVlB2bFBlbkVoaDFJamdPSG56SGw4M1R0M2l3elJpZ1k1a3JQNXpDMkpzNDJFTFZScXI2LXgzYUJEYjhFbmJfX3B0TG8zdjZPT3BCeU5XX3htT1ZIbnRpeEpuSjNQbFk4WlY5TkJ5ZjExMlVSLVpXLWNBOURyQ1d2ZTlsN1RYUXdqdjM1M0JNUFB2NVo1YXpIZDRkQ3ZGRktld0stSmdoa09oX1Zwem5xclp1WEhQa2s1WThydHpfQS0zcDdZeDZqWjVqRk5lWVlSaTEwSnJSaTdkRlRxdEZJVVp5OXNvZ09yS3ZXRlVpNlZUY1lmXzZGUkYtZy1BbmszX2JuaFpKLWF6WHZIQ0Nwel91Q19DY24yejZRa1VCU0ZiWXBOUzdKdkEyYndtWWJmLUJETktqRXI5ckN1UnpqdzBMTEFwVHlESDdFVVUtN1llMzl1OENyQ05YSjAyR28xUldEOTV6QjA5Szl6YXJmX1NQRU96RExUOEhoaQ?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T17:57:13+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Manchester United transfer target rejects move: “I have no interest”",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV044aHhtb1ZYUXhqS215cHFjdnZCRGg4WVZKa29JeXk5OE82bUVTNFU1aDZ1elNFSXZaUVpjYS0zNmVNQ2RFT3p4bFBJbkVUYzdoZmpQNk05SXc4OTlfWVAySTlmZ29KUkdHVnlYay1BcmwwN2dWZXc4WS13ZWYtal9SZ2JJMUhlQW9ZcVZKLVdwNEFieVhFZkZGbFJqVTdPOU9Z0gG3AUFVX3lxTFBPN3ppZmFwZHFSLTF1N01XNkZJTFV1Zkw3U0VBeW80bXJGckp0dzdxV2JrMmxaQ3FFajg3a2NoWS1xNkloTGY1TWlEZ1ZoX1ZMclBMN2MwWFktRWJVM1Nxb3NfTXEyVlBWRU5JNEZUY1BaNV9QTTJSN0lDYndlQUlwZVUxbTdQYlF1UUFuVk9YQnhjV2V3RkhfeHR1UWU3QU45Vy1EdmxEZlpTMkJreV9ZU0x0NEdfRQ?oc=5",
+      "source": "Diario AS",
+      "date": "2026-12-22T17:52:14+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Ivan Toney makes decision over Man Utd transfer after Ollie Watkins message",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFpnS3lMMkRuaGQ0d2YyY21HNTBDWi1zMjBuSVBhYTFrUUZtdUwwUjd3MzBUelF5VFZUb2ZCcEtyTHhjV3pfNW11QUVrLXd6SEIxenk0OHJIUzVSNWQtZnVzMW9vOXp5N010aW9HOWl5XzlhSHRJYS04SmRPTm5jRkh2dnVNMVVVdlk1MGJiM0ExVHdNTUV1Y2VlaFkwcUZLS3M3RUxIVmvSAa4BQVVfeXFMT1RYU0RJd0VxMUJxaEhSWjJYZUpFbENGdzFaVThZaEdMQ29jSkpjM2tlTk9PYnJfZndLR1dzaGM0VDIwMXZ3T0lxbjV3WnRkSW9kdFRfVFV4Ylo2TUY1Z2xFeTJFOTdYaWgzUmNXa3pQTHNKVFRqUXV0UmZPM2lLOU13NlItSTJWS0lLM3JsakQ4TFl3eEpqMWctTEhPb1QtU0pramlIUUhlcVRSYUFR?oc=5",
+      "source": "Metro.co.uk",
+      "date": "2026-12-22T17:44:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "「時間はあまりない」ポチェッティーノ監督がマンチェスター・ユナイテッドの1月早期補強を希望。アル・アハリのトニーもFW候補に",
+      "url": "https://news.google.com/rss/articles/CBMivgZBVV95cUxQOUszU2F3RGFfckxhYTNLbFNkblRUR05YbHRDTDRlZVp4RVFqVlRPZlRreFBlbUk2ZVhoaXRVS2NOMTYzY01Cc0tSXzZ2Yld5QXQ5VENvZFR0M0JaUWVMdDU4TkZSeEZ1aUtPNi1CQXdmVFljSjJDbjFmbkNhcnJuQWhnX1RtejQxdUd4Qzc4ZkNNUEZzdnFnS0gtOXBQZkREQ3RFUEcybmROZFlGcWJWcVpweFM5Tk9qdWc0WE9XU2FhRzROU01DRUk4Tl85UGpLODZUb1ltMFpjMWYyTmhqZnlQWE9LT2RfdjF3bjVxT1hjY1ZnNHlzalBxNEpzaTJIMEZPamRtOWFnY1RPQlZpemFkNllEOGZzNHV3OUNPX0Z1RlpoOGtzWDY2YTdyeVk2LW1oNGRSbDIzMklwR1BJWVdnNjR6QllRbHc3RHpWYklZY3pzbmg0T2xzOWZPUm9oRjZtVS0zd3lHWEE0SzBqVktycXNFcmlMR24yU2J3ZzhBNjk5cU1qSlZCX1dlQ1UzWDRCdmdnWHBqbDM1S3Z1dFNnOTEwQWNLS1BsQ2R3bGZyLWZZbHAtZkZuTTJhak1sSjJ0bHFZWUNvYTZoX1R1Q0x6cUoxYjl6R2hoTDZDeW1hY3M5Y2JQY0ZNZ1ZyWFVGUkQzQ0hnOEtNSWlQOHIwdzlIN1pIQWZZUDFDZjhOcVp0WWtZTko3ZUhRQjA4U0g3a1c3NGRleS1KQWpKVVlPcHF0Z29hUENRNnIyZFBDOTJPXzJUUDVISHEwQm8yaVh3a2s5aXZrUUZrLVJOZThKd3FNR1FaNVNiSFdva1hDTThvR0tDSzF3QnBKSW5VV3F5WFR2aDFIaDdYdnNiV0laMXZZeEZFbnExTHY2bEdUdnlSRUdRQ2d3OElKZGlCUEhVak9ZWmd2S3RxSG1BdDBVTDhuZUhUUHlDamYwbVhnZ0ZpSVNPQlExWm1ndC1FNGpaQUFuc1Y3ZXRVSGZnY2h3aU1pQTZjdTZJUHg5VWhsZTRGSkVHWURERjI5WmxUcGlZOWEwN1U0ckY5Q0RBbzhXcXR0Q2NvdVp3WjUtZXhiWVhrai1YYjVOTUl6ellXdw?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T17:10:44+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Transfer news LIVE: Arsenal plot £84m bid; new Man Utd striker twist",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONUMweTBvMGtUNUpBNmdFQ1Zfbm8yTXlxbks2LWJaSUU1RWw3a05YQzFma1MwN056Z3VCVDhsU1h2cHo1b1NuTW9vbnRURlMtcV9qbjFNUE9sYU01TW1WMTRJMEhtZkxJbEg0MHBsakREbl92MTBFQkV4aXltZ1hJWWRaZTdmcUJDQWluZTlTVUxmX0RfWlZIdkNwbmN4YnJFU2kySWh3S0xTcDI0X2QtMjVOcjlwNTY0eUVhWkR3T0EyaDNRLXVpVHRwQk5VazRwNkRtXzZKbnJTRUtC?oc=5",
+      "source": "London Evening Standard",
+      "date": "2026-12-22T16:55:32+00:00",
+      "price_jpy": "約174億円"
+    },
+    {
+      "title": "Man United transfer news: Could Ivan Toney be the answer to club's centre-forward issue?",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUjNKUHQ4Yy1QdlI0XzB1WE5fRHBOeVAxQ0tOZW1YU0lBQmtFZWc2ZlRNNzVPMEdKNDNCazAweGF4Q2FOaXlyVUlGd1Jrbl9Bc3JyVEdDVWEtQUhNOGI4OVVmY1YzWkRJZjBGZTdOZEFpeTllbEhOOFNWLVNNSGhqQzVDdGw1c1dzdW4wcTdPMExodnltMWR6aGdvY2E0WEptajMtMTJIVnNOLTZqaUhocXRTYXJubkd1RlpSZnlPeGNOeFFLQVRscVctNG5CSXJxVjhBTw?oc=5",
+      "source": "Sports Mole",
+      "date": "2026-12-22T16:38:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Manchester United transfer update: Could Ivan Toney return to the Premier League and help Mauricio Pochettino's side in January?",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPU0ltUVhtWG1VeWE4bTlkSm1KdFVvRHY4VkNsMUpiMS1sWHQza1c4WjYtNDVTeEhZWVAtWl9yVXpDOWRPY1VhU0ltMDNNUnkweTFwLVdLSHF1b0tyNVNuNEptUlR5bnZVclA3SG1ZRnBYN0VUbF9tSm1sc1VqNTNma3dtWkVmNTdrekJha21IRXVyY0hVWHZNaFpTSHhWSFNNUl9VZ0hEc1VacTZKaVBaY2Ytb2g1RmZhc1hCTW1LeUdZeno0VnprWVdUUmlxVV9aUlpuYUtvaFpRUTdvcTZlV0MyV29kVV93UmVfS2EwekRyY0RrbDFSeVVRUGNLZXpjSzdPLVBn?oc=5",
+      "source": "Sky Sports",
+      "date": "2026-12-22T16:25:22+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNVc4cVdDbHptYWVtR19rTFJJWnRtdjFpMVg5b0sycmVPQ3dIT0xhTzZreDhURnJBNFRmVkxUVDFzaXU0Wm1ZbVMwZU1RVTZYZUhUaE9MbXJyUTYyTmJfcFhyVDhSakRUQUN6bHlWc2QteEttVkFGczJQSE4xb0lNanZpalUzUTdCSW02LVZobmZ3Q1NZUHE4WWNfR1FkV1doazg4MS1SUmprb3dTUWFaZjFKbkg5NEhnS2pGTzFEMkd2cmZxb1l2eWVfczFfdHpuU2RlQkJqQ0MwQjFiOFhoSUhsdHBaWExHT0lxSEU1Ujc?oc=5",
+      "source": "V2 Radio",
+      "date": "2026-12-22T16:24:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man United transfer news: Amad Diallo in line for 'shock' move to Premier League rival",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOXp5SmZsck4tbkI0WE5KT05CdG8zOTBIUTk3d2VNQjVkM2dCWlZNNU90cTdzMVg1Y05VVkM0VlEtMmh6RWVxaW9sV19ETTRGazZ5QXlDZEIxaFhyOVFrNHZFWkZVQVZsM25jUGRTZW4ybWM4NE5wRGhTR215RzJNelJ5MVhtbU1yQWVzdFdma3hSWXZOdWsyaG02UERJczV5N0JyenVWcnpiTVo2REZqZ09YeFZPOW9qMG56V1BnX0VCamhZM2pJZ2prRWFiS2FiNzdZS3BuX3lGZEk?oc=5",
+      "source": "Sports Mole",
+      "date": "2026-12-22T16:17:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd January transfer news: Who might leave Old Trafford?",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0V01RRHBNcWlTUlNJdnliODBaYVRFSkFlNGFsUnZHV25qeWhCeURlb2I5NUFIY2JPM0pkNmRxX1RkaHZJc0RwQVRya0RkSlIyZGxKMlYzaWdDTmF6YXhVaVZId1hCU1oz?oc=5",
+      "source": "BBC",
+      "date": "2026-12-22T15:39:05+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd reach decision on HIJACKING Richarlison transfer to Trabzonspor",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSEpvRG9IN1hyel9EUFJHTk44V2U4Q3lSeFFHWlE0VTYxbDk0M2tzRTJ5Vks4cWhvSG9sVGJ2Yy1BbjBXUzRCOFFZVjF3UDFpcGV1dVEwdjFNTEhTMXZ3aEdFNnZhcEthZ3dHVS05aVZTVXlteWhKN2owVXI5b1Vxbkp0d2hMRE9aZDI1Vkt2MnpqNHNkcExfdVJMSlVuUk1OSXUtU3RycHdmWUdzNWctQmpfaVVtMWg3UGc?oc=5",
+      "source": "TEAMtalk",
+      "date": "2026-12-22T15:25:01+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Shock Osimhen to Man Utd twist after transfer ‘dream’ revealed",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHVySEZGYmtTQTR0bEQ0UUxwd3ZORUhzVGhja2dQYXR1eC1HdWtBQ21RblQ2ODlkR2RscWt4UjVod05wRlVWUmozbW52SDQ1YkxYd2pOVjlPdTdzckpfUWFYaThQTE1VVGJBM21vRk9vNUZzbG9KdHdVNlNEblkyX3pHcWkwZ216Q0I2cWpoTS1HTmxF?oc=5",
+      "source": "London Evening Standard",
+      "date": "2026-12-22T15:12:16+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanF1d3pMQi1iamZjUzBnQ2Z1cUVZY1BDYlRlSkJfNmZOSTNNQ1Fnckxzc0RqTWF0LXNrVDhvZDR5cWoyREFYaVVvSmJvRGRIYWJReFE5RnhZT2xrYmZoZGh5VVBnVmdjTU92UXo0cXhxUU5CcmtKSVF0dnNsVnRsTnFOQk5VQlZyNDZlUE1ZaHZya1FkbkFoNVhYbkJEUFhuYzgyS0V4bmw3enQzNDFPMVJB?oc=5",
+      "source": "Football365",
+      "date": "2026-12-22T15:04:12+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHFuc0tndzhHd09ucmp6UW9GZ0otTWxwY1hhNW9yQ3hrTlc0UEh5eThqRWFSb28ya2FVNlYyN0hycHpYZ3AzTHN2d0RjSlJXM0VPOWR3OFB5QVBHem5pME9na29mQUpra2JNaXNGRHhVODhCOUJxUEVlcTlnTmZpcnJmdG5fUUh3MnhpNTdnUjlPQjRzZ3RYTjlwcWp0dEh2YlRQQUl4SGN5ZG9OUnE0MlRON0wyc2pY?oc=5",
+      "source": "Football365",
+      "date": "2026-12-22T14:33:07+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "What Man Utd must do in most important transfer window of club’s history",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTBsS0hhcEhKRWozbTc5UW9SZl9aclBNUUFJQnFxV255Yk1hR2R5RU9iWV9RVjVGcm5QM09TRnpvRF9ES0syWk9Jc3hfajNGbjZPTWpoem1odFdrNmppTkJQS1NXMkEtQTJxSXpYUUFGSFNhNmNra3hxb0ZlOXV5U3R6SFB2WDdGS2JZTEk1aWVoeWxRSHlRc0VaeDhESkVoZk5OSmt2X2VpTE0?oc=5",
+      "source": "The Telegraph",
+      "date": "2026-12-22T14:07:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd transfer round-up: Setback for Reds as Ollie Watkins rules out move",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX3FhY0VTbzZjaFRqX2laTU1QMjJZbTh0MWdTOXBvcFI1WEhybkoxV2NnckJzTldVUmFQbzFiUmVZQmZPckVtck15WWQ1dUZLWjJaMm1zQ1BhMXJTbkpNbVpfR0VpRmhUQ3Y4clFJNE95bU1WZ2M4VzlsbTcwWC1HN282Y1lzaGcxazJ6ODBQTlJSeDZjTjZ5Nld0dFJieWtNQVpYaF9mZ2R5WHV2V0lLUXVncm1ZeGlTem1n?oc=5",
+      "source": "United In Focus",
+      "date": "2026-12-22T14:03:39+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Amad could sign for Premier League rivals as Man United plan January sales",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNseHJoY1NVbGdwTXVNdm1DbnpmVW10cF9PdHZiSjI0ajgzdXZwUm5ha1BrMjhLSjZZQ2RZRFpGSm90QTRtRDh1cDlVRWhzQWhUQ0wteWJCY1labHFRVjF0RERKcVhJZGd2ZnlvM1FyWjV5NFZQUkNHRjdPTjA4eWNmV1Q5M2ZkR3dUZWZNLXRoTjg2bFFxZVFUUkc4LTBMODl2eVZn?oc=5",
+      "source": "talkSPORT",
+      "date": "2026-12-22T13:46:53+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "アトレティコ、ユナイテッドで序列低下のアマド陣営と接触？ 選手本人も移籍に前向きか（theWORLD（ザ・ワールドWeb））",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40WUI4TUtLZ3h5ZVhaZEFKRW5MRHNvbm1ERDJ1SDFTckprQlQtUkJmZ0VIQW1SX2JxZk1IdzNZVkEwNjM1aWdGUWtOa1BlZ3JWcTlad3Z4M0l6YkV3bFhxV1VQcmdPR3ZpaWpGOVF5M3VVUTZaSF9pRjJjRlJVeU0?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-22T13:35:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "アトレティコ、ユナイテッドで序列低下のアマド陣営と接触？ 選手本人も移籍に前向きか",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sTFEwVjloYWVNQS1BTnpidkptZDJoSzVIYzk0YU56bXpTc0d6bFQyLV9YbHU1WEdaYnkzNXQzQWwxWjRyd0VOR1VFTFY1aDM1UXRtdHRvU01oYmFFNTB2YVEtUQ?oc=5",
+      "source": "Excite エキサイト",
+      "date": "2026-12-22T13:30:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd handed golden opportunity to sign prolific striker ‘open’ to January switch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbTZ4dFRpR2RqVElnbjQzVnFER1M4R0ZoYTg3TkpLTTZSb0t4cVhWU29ZVGcxSGw3RXZ0eDgyWk82YnFNcGtIdVRfdjlkbXB5bzFWdWdQdVVLSFVZNGVFdHpOcDd3Z19lc25KV1kxVEhZdnVXeFVRcDg2WUtYX0JWRFN1T0Fkczc2MlMxMS12NUJKa1BwN0MtN0I0YV9xUGtreFZTNUp1SFphQ0tk?oc=5",
+      "source": "Football365",
+      "date": "2026-12-22T13:14:19+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Who Man Utd could sign after Watkins snub as two major targets emerge",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMTU0QTl6UHJqUFdNMXlYY3RjeUdEdWlSbGVjc1JfMk9xYVFqLVowWml6b2FaWC1Gb2JPdmxBOU03dnk2TkV3c1MtY0F1TXZLR0Y2Y3FLMWZLYnBVMkZzeGlhNXpkZ3B1bEUteGpzc1JBcnlfbUtYeGR3NnhPdHIybm4zYWpCVW5CcVg1d3FqaWpQWnN6anZTZ19CSWRHOG5EZ0ZxcmV3?oc=5",
+      "source": "London Evening Standard",
+      "date": "2026-12-22T13:10:21+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "ブルーノ・フェルナンデスは退団すべき？マンチェスター・ユナイテッドが残留争いに直面する中、ネヴィルとキャラガーが移籍論を「ばかげている」と一蹴",
+      "url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxPR3J2V2pyV3k0MDZvZG5EWmh1cjhWNVp4ejZGWk1FT0luQlByZGt3V3ZLbV90bldpdmNYOVZMWEJsZElWaE16WmlzRzhnQnl3N3lXMHNzNjE1MlZreUtvdDNxM1plejUyZ0xqejQ4SHY5TWxodEZkZXJ2TlZsOFA1ODZ6Z254TEFQS0JHQjllTWxCNGFWS1JoVllGNGNYdzdEWDFpTnVpbUg1V3pHU3ZSNjRjOEFpRHJNQ3RZUEcySHk0Y2dsTjlxdkJjLUtQM0ZYR3I4Y0hKcHZQRlphQ3hPQXltVzJ6UzVaWTZERW1MMU9tQ21ic29UTl84Q21KNTZGalJTc0ZjY29hTG4yRzBMdEtWZjM4WkhjZl83cHZQRkd2Zm51dEJ1Vm9fN0w0QlR4c285dDNiOE83ZWVKZXhISW5oSmRkc2NYdDJKcDQ0MUpRZTV0LThycHFfbW5BdFdYYkJoRzNXYi1pU2tpc3VvWFR1enAxMHkyYjV4Uzg3Zi14MmcxdXd2ZkxfcVdpdHZwaUF3NXVMVDNYZkNuVmJ2U0hnYllvaXRJWEtXT2xPRFlfZU5QckhKVktZeUlSMWRnZkM1NnI5NUFjcVp0UUxsUm5hOGJoNlVxVkJVVDVBZTZINFFLaVlKN1BOT0dBbTM3T1Z3ejNuUzZPbTU4TEE1MGJjUjhpcXZCSGlabllRZDZEMl9PNG5VbUlsR2lwVUdjczJiTy1ScC1DUFlQX1phUVJVWks3MmRmSlpWZHUwbHd0VjZxUEs3aXlaWnNtZnZEc05nOGdmaXFvbDF0WXpya3lBY1FjMHJPelBib3B0bndzUFBodnZZYzYzOGZYV2ZaLVFobXhoUkhnQ09qVy1Zcm16U1FnQVRUeDFCb1ZXcEhPNkhjdlRLMHlNY2E0MHdMSDlxMEtRWGJrNFFZXzlBT0psMHA2YU5oRXFMUW5uTkxuNTNsbS1mVENvbFhtVXdYUlJackhRTllwdzRWdHNpYU95eXo0b1VTcUt2SEdpalNmUXA1TFh3SklkTTNmbWNKRHVOZGFDVURZNVhrQ3pwcHlJbXFOQ2IzUmc5a1pGR25xaVRuMDNXSkg4Z2UxSzJ4d0QxZ1BFVkV0N3VnSDZWTmxXeDBkSWY2U1FnTDIzTm1qVWptQ2tYVDYwdnlxdnRwNExCcmI0S0ZpbjhwT0pGWlpNVDd6S3RGSWpPRlFJZzl3V29kSHlkS3BTY0lvdU9kb1h3VlQyaGRydkhGUXZiZ2M5NDlMYkpiY0dfR0hOOFRRN1ctaW54NzZtM2ZxbVBMWHZnaGRPdno5d1dSUHFSNlFKbWs2ejMyelJ2cTRuN0pIMVptSkdDYmVTRXNKcnRPMk5LbWVvR1lOeWlTd3B0clFJUnc?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T13:05:17+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "エスパニョールのモンチSD、マンチェスター・ユナイテッドに警告。1月のフェルナンデス移籍交渉を否定",
+      "url": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxPRlR2VlZGTGRGSzRUb2FYTmdyTHZGTVJqUFZOWTV1NXo3MHNMa2ZObkFFMXBVM2htTWIxNWw4cDNWQ2VFNWU3aURQRDFtbFR3eV9tUUtLM2ZySklQX2VUOHdvSkJhRDJrN3FOWE5STWQwRF8xTkhzenhyRWJZd0k3X3pKMDlLeVFMT2xrclZ3M1JZclJ0UEFBLUttY25JbVpaN0U1QXZxMFlVNF8wNC1lekVzOTJZYzIwZmN5bU9wSHlTWjJKZEV2a2VwREpQc2RtemVkZU14OWVqb2hWTjBRaFYwYll2dTY0czRMUDZRekM0VTkzb05CXzNtWmdaV0p3WVV3SnRWcnRxNVBTU3RjM1FYaTdrVHRLN0p5cTQ4TXhpbDJwUjFpRGRwSXNNR1NkUlpDd2pTcVQwNzBkNFBaTTJubjd1TDgxdGQtN093NjNMRFk2dDJkN041WnoxWGh3WWhZUVE0RjQwWi1zVjQ3YVl0RkgtZk5OTkthVWJwRWhNbXBTYW5Wak9RZlF1a1ZwdE1XWm1BVWktak90c0JkMkExYThCZ2hVM21uSXlRajRMV2pJN2hvTnhKNVRiVlduVWdFZXFEb3dwanlhNy1TalNDUFBDQU9xdmtPZlY3RzhLcnlIT0taRUpvZ2RRNFRYWFUxcGZLZlJaYkhQTGRkRTlZRlZ2Tm9tUFZOM0sxVHpMZXBWWVR0RlNsa0tuWkNjSEtKQk9heFRwbXZZaDNEYTA1RGZ6WDc1TEhLVDZ1eV95Q3pNUUFRc2FXX3NhYWYweUVXYnU3eHlHUklKc3gwampXenE1aFBhd1VSY0hSR1lkVUFCZDBKTl9Ccm9UMllDM1FoSGNhcjI1TFZWVEswRWpjZUttb2NQMURHWE82VGxuV05pUFNRLXlnLWc4YWsxa3pQTXBLaTQ?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T13:01:11+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Manchester United have something up their sleeve for the January transfer window",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3BYV1hDa3JZOXNhcW5CWWF2ZFZCZGhqcGhXZjFrOFhGaElVdktfbWY1d20xQXVYeU1KeWlac0dUenhXTkRmZW9GNFoxam9WN2lZVnI0emd4aHV5dWdrVWRPOUF4LTJ1RGVIeFZwX3lRODdwdno3UGVGSDVlRmJodUJTTXVfSmJKOWpMeTdWd2FlOEY2SHp5M1NKeWIyYm82MWJF0gGoAUFVX3lxTFBrWlRvV3pQT3JFQU9OY0lYOGV4UjluNndjRkNHcHo5c0lPbnljQmlYMUVrSjdzMk52bW5qVUtvSEpGUTVSc3luZkpRQ29lTXlfMDFkblFoRUI1YzVQMll5NUh5WVJkWHVjdWRmSlFYaEZnN1FwX3NoeVFfWWZsc3AxM2loYmJxSUR0WTZ0X19MMUc4aUo5emlLUVdlY0RkcUI1ajhaS0xJWA?oc=5",
+      "source": "Manchester Evening News",
+      "date": "2026-12-22T13:00:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "ローマはマレンの大型契約更新を進めるも、マンチェスター・ユナイテッドは諦めず。売却ならガスペリーニ監督の反発も",
+      "url": "https://news.google.com/rss/articles/CBMirAZBVV95cUxNNTFxUVNsaUhsSFZyYmt2SnpGelhTbUxhOUZpOTFCczRDRXNGcFFKTThOV2VDeDJIX2YxRVJGaTBCZXdhSDh4ejRGeWx2M2hwTE8xUmEtdnZocTE1a3U1aTFjU1kyYkRFVWxpZEtac200bVBZWXhua3M1bThObmtUOXRuT2kwQ2JmZjRTaklzT0ZCT1dIaTBHYXhRdjZ2NWhaa283UUVYUGxZNmhrQlNiRk4tLWFBRnlhaklsVlJSV3IzT0I4N0pUVW9HTF9wSTNvLWVaSHVFZTVFYnV6eVZ3WVFLQ18xRU51QjdYN1VnbVBmMVBHT3VTV0E3M2NWalRpV3pMSF9wcFd3OUN0QWh1YlhSenVTMmtYWWhzWDJ5d1RPS21Xa2xvOWRlQzdON1E5WW41T19VdU8yZEdqekNEYkMxcTNjay05eHI4Vmp5eC1vS05WN0dSRi1EcFJETnFpbFFsbl9Ndlc3a3c4MVlsTHVkbzRTRzlIQTZkSUFCTVhfUWZWWTMzNTlDQUdMb1RkTVd5clIxdm9MRXdfODZEYUY1dTd6WXZoMXp6S3FrdjBzelNZekgzNjRscTJZMUlPV1FEQll5bHA5Yms4YUhZVXBHQjZjMFNkMTdabmxjM01PZy15YkpPV0dCRWVFSW1PWVRuSk14TUpsWlh4SUxjbVpUTkZpbEN3VXpYY3NFZk9fWVM5SzRYelg1VHBwOExMVHZMMFpwX1Q4UUpvQWFiSlYtbTFPRnFnY2UzRG9fdGdrc0tiWEhsXzZiWmswRFZMRDJIckxZbmx3c3BnSTNjS3hBb003T3Q1cnNkM0Nud3JtTFc1clFNVjNkTm5RV0l6UlVMcW5UU0ExOFZVZ1NpWi1LTVVTSnVLcnlVZG5WdXc5dF9jVDhYUkhtZS1wTWFwUkllNm94VzhDT19HZlRvSHlHakpOU2QwWmNQeEgta055cFAyUTlKWVR3YXplUTVyNFZXQ0NiSlA1aUNkQmJfTXEyRmFZb3BjTE9EcDNfQnFaNUtBcHhDZGpDMFZRVDJNXzZibVpOek81Zm51SW9xWWtwcjk1UnBrZFhkZA?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T12:48:43+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Fernandes urged to leave Man Utd as brutal transfer verdict issued",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekEyQWUzQXNfbEZHbVdPOWdVaGt3emlxUk90eFdJelYzMDJlOTQ2Y0dGVWJsZzdIdFJpRmo3X3NaZEFTbE9QWFZYZmx3SnV2RGNHdGtzdUdqMkxTLUxFdjJrYXRlNXdKeTI3aXlQRFpvczZzZnlybVpzZ1pHSkVXeTc1dWtwX1NPaEw2TjNzWmNUSldERkkzM29odXNaNWViTEE?oc=5",
+      "source": "London Evening Standard",
+      "date": "2026-12-22T12:47:39+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd to terminate two transfer deals after striker removed from squad",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRW1kN1FFUmQ4MVJTVFB6WUxTdkhZRzJmM0d1dVlINUhWS1hJaUdpaXF4RjB3V0tHTThONnNpMnhnNjMwYnpRaUx6N2gwbU8zRDdQSlRvaWVZYXZOM2twWVZFdkp2LTdiUmlINUN2aDl5U21SbFRNV0VOdWZzN3hJOVljZTc5UXfSAYwBQVVfeXFMTXIwRnpJTWFtRm5qNVl2RnF6VXpielBrLV82OUtrMktjLWhMeGU1V1hIeFpwUUhuV2RlTTQyR0VSYVM2U055RGxaSC1ldXFYY2ZWZVJibzFyTGZEOUNYWlRZOWxCYXpyc1RRdml5ZTctbFkzbE5tLUZCbDMyQk05QzI5cXRUWTJnUTFSS3M?oc=5",
+      "source": "Daily Express",
+      "date": "2026-12-22T12:47:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "マルティネスはスペイン移籍を希望か。アトレティコがマンチェスター・ユナイテッドDFに関心、チェルシーとリヴァプールにも打診",
+      "url": "https://news.google.com/rss/articles/CBMi6wZBVV95cUxNWnhFLVR3OTdkbHlROC1PU3J5RVZ2Sm5BLVpmXzJrZFFTZE5VQ0tGQmtKMHZuM2lYS1NSaThkaXVBb0E2RlhPSmZXaVl5MV81Y3hDR19qd2w1ejl4N2M2b1pJM3djbmV5Wm0teGFOcVpMYzFYTlhvSkw4aWlBV2ZESmxUcHJNZUlSaU54TU9qODVma3ZoS2dfeDV4TzBxal91SUxLRFphREptMDFseFYxX3NDLUFuYnpGT2JORjlQb3A3ZXl1NC1vLVVoNUNIV1otbTE2SFVfNkRJLXBKUV9lWnhic043eC1vc01tazRYcTlFOWxKZjUyb2JmSkI0aTgyTlY3bkt5bVBzUk9YMTZsczhzaDlJTkdWMVBFZXd0NDQ1MVNZV3dzeE8tWXp5TEtkYXRYZjhWZE14Z0N2TDZ4X19vbTlaalFMcmxiUERoQjFtWjEtRU12X09OYTZTV0VXRy1ybXFwckRKRWhZQUdhMVNyZW1pZFdYeVZLV3lWUUx2WWJhNVRCaHljUVFCbFVGUVVxeVRjejBFdlNULU9FcDlUaUJrbWhBcW1nZ0hVb1UtRjRuSkxDUTdOWWYxT0R5YkVWME5kVEp0MzFUam1DazVSS2FDNVJTMFppTXd5QWNKY2VIeUZ1V2RsNll0Z1EwZUV1SmtXaW15b0FnRllaTGk5b0R3UnhqR2ttZ05VRUZVdHNjUUVKWW0yM081TGIzckJPa2hhS05seDdqWkYyQm9ISTdpeHc5WmEtZWRwWlpRZFNKUWxzQW1BY21SQnc2ZmhvQWR3bjJ2TGVVMVBqNXdNMU1LdXRhVk43ZV92RnJZdFY4NFotMnQ2c2xIQnlRTFREbG9WWk1xZUVTdWV4LW5UcjhULWtlcW9GRlctcWloUmVfQzJ1dmk1SXRSMVhOdFhSN0hveF9CM0xNYm5NOENqTEZHSGFNVlZuN3hqUGd0Y1pIYmpZZ0hyQWRma1BrX1pmSUxJVlk1d3k1blljQ2lKc1pJaHQ5VnZpYUhSRjVjY0g3Mk9rUWxsVU40Q3B3UWFOT1hGNzZnamRwN2hvamF4M05KVDdydHFBOGY4QUl5d282SzlaaTlYX09iWkNQYXgwYkRpT29Ka3Rpa0ViS3IzSDVienZLMUpnRExtZzZHMWo2NTY3bE1XWQ?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T12:35:56+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd face double transfer blow inside 24 hours as striker targets unlikely to move",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1lBUk1GbFg4TERldUg2cVJmRkJ1RnhBSlNuYkRfX0dpRHBjM3VLdjVuUHpsc3hCdnFoU0tLZjFoOFUwY3NBcm1lbkVKcnFIWFRHemVDRWdHOFRKT2YtZktjQlo1VE1rRkFwT1FWbDRDbFJIMC1xTTlnLV8tOGphaUNSS2tsUl91VTFvd0Nkbi02WE56YjU4TDdB0gGfAUFVX3lxTFB4Wjl1d2JtMHhfM3Y1dHd2MzVKLUtBOUowUUQ4dGZiX2JiVzEzLTc2QndxQzZsY0hOMnVnaWNKdEN0c3N4VFdTMHp4TlRmNUwxRFZUQ1VZU2hISUlWNUktQ0dvcllBSjY2UVc5cnNOeEtwTk5NZXVaWlJjdnBhUWFIVUl5ajRyc0RLWVpkZmJNdkhYeW4yU01IeFU2M2VWRQ?oc=5",
+      "source": "The Mirror",
+      "date": "2026-12-22T12:28:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Manchester United set to make two loan recalls in January transfer window",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXo3LUlfcTYteXNCM2dsSHU4aWRWVlZxaWtteHZTTUpWRUlkaEN2TmNCY1RjV3FZMUZjb25hb0hubmxaeTFYazhTNmVkZmZZRGpJb1BNMGY5VWF5R2M3Mkp0YW0xUUI4bnZqYWNIbjgta2g1V2ZkcThCVjZqWGNFeWhUcFdTZjZ4ZGVILVNGSS1fcEhLTUZPNUV30gGfAUFVX3lxTE5kUEhieENudkJQWERfQ0N3SVBTX3hmR1hLaW91cDBmaGgyZ0dCSmtFRk5Vcmp4bkl3WWdqR0l4Z0llQmdCZEZuekd5MmNzbThpZjRVUl9YNTk2cTcxeXRMNkdTQTg3RnJHMERqM1JLdGpXRmlwV2lab05rVFpRT1VhQUVuejkwQW1QRjVZOVBlQUpJQ1ByX0FicW5SQlVvSQ?oc=5",
+      "source": "Manchester Evening News",
+      "date": "2026-12-22T12:10:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Ollie Watkins responds to Man United transfer links: ‘I have no interest’",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0Fvd3FiendsUzdxRVdPN1VCcm5yUW9XTWxuM3U2MkdxMGRMeVQwb0cydVBMOFZLWlU1ZUhJQ2dINHpRNmF3UHJTTk9paUJQR2k4Wmp0ZGlDUTBDbkFKd2tfUGpQOWREY3czQmptbF9BRDRPdlRUY2VpWGc4eS1tS2RDX1lhZFBmeEJ5TnZEZ2g2XzlHUDd1ZjQ2WlA2MzdfRmZNRGRreHM?oc=5",
+      "source": "The Independent",
+      "date": "2026-12-22T11:27:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "オシムヘンはマンチェスター・ユナイテッド移籍を熱望？ エヴラ氏が主張、クラブ側は拒否したとも",
+      "url": "https://news.google.com/rss/articles/CBMitAVBVV95cUxOMWctNmJITGRTU1RELTZMZ1h2b1BDN01JYmpkcXhjdzZDSWVPUkR0QkpIZ1ZjOWI5bm1BVmRvWHFrQkwtMjc4aXRkcW03eXhQa1U3MjNDRVlDSFA5aDFMLXZheXUyVTlEV3JlRU1EczZvQlY0RGJtejNlTDJnc0g0dk9oQ3JIUFFQbnd3SWZrbndodW14b2RqckE1UXRmZTZObkdPa0NRUGVXdmYxaHdkU251VGUxMXJ6Wl9UVTZBdFhybG50N3N1ajYyZW9vNjZDbXJGa3dLZ0sxWHg4M0RFY2dxcUZyOHREbkVUc1hjcElQekNGY2NBSk5NUzdsRmFPZFZuLVFrQWFoblc0dXppcVFHQmV0M2RwX0Z3eGE1T3JERzFfSnl4eThER0xoY21EaDF0dHlRVXZ1RUphRk5MNTIxMmhKQjNmdkR5QVExOTZvbE9EYlFvSmJXc0F0akRmbzQzYW5YUGxOazd3aFg1VkJJekpuTzRIM1oyQjFxNzkwODlmQm82OERMRE1NOVJLazFFV3ZKUG9yUnYzd1V0eVNfR2ZNOW1zMjZrcU84QzZQc1VESEJjbklFZ2pqOFIycVF5T2FpZldlWUUtM2xzc3dVdTlvLUgyVjNPZ3NJNUFFY2dWUFZpNHN6eTdXaGczdzJvR01DS3lITGJ5dzRKeXdOUFBpYmFQZ1hsLS1iVnpETnVYclRVNU9FNFhFOEFLWW9LTjBCV3JGQ2ZrTXl6Q2Nxa0lqMXR1ejR0eFlYWndPeGdaTjEtQmlkSTZtd002Y1M5cjNqUHVDeUdRMTBwOXV1T3l5QzJpUHJNYVFFMzlSclJMbkpxVHV4T1c3ZnRPOXB2bVVxdnFBanBpeFYwRndwNVpSMTk4Nk9Md3laOTVGMlRsckc3NG5laGpDUEVfcDcxRQ?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T10:39:17+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd's incredible new XI after green light for five £229m January transfers",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORXVxc3ZXclBVVWtwQTJZb0VtalJ4RWsyS1ZGTnc1amZmdnRzWXNZYnJabXdfelBHelRwVjc2MjVKRTlZb0tNck92YkhZT3N4ZEpPbFJuVk1KMk5LU3pUc2NKbmhhNUtPYWhWTzdaT3M4X3dNcDMxRU42VS04ckJrdU53ZW9rTEsydFoycG1nQmV3eDjSAZgBQVVfeXFMT05rQ0IyMmZ6ZWJRUU5DLUtuZmNZN21relEzUFgybjFmVmhkeWoyZFRpZDdQaHBacm5SSjFNdGRlNWU1cHpOcXFqdjBRVUVtUmFEVXZmS2JOVUR5QnRPdHN3aFZxSTg3Wi1KLWdGN29NMGlXVnIyT3ZWbS0zWTRtamFLWGdUTjFpZFZJTjVCeXlZalVWNWVFWGI?oc=5",
+      "source": "Daily Express",
+      "date": "2026-12-22T10:39:00+00:00",
+      "price_jpy": "約473億円"
+    },
+    {
+      "title": "Man Utd ‘set for striker deal’ as January transfer decision made",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWTlKWGtrM25JUmdNMUg2TVhzd2s1YzRVaWRyWHE2LW56bm8zSXQxU2xDMHM0R1diLUZPNHZTd05Lb0VkNk5uTnhYOUlxSWdGdENFME9Sc1JrVHRvZUhMWE1rT2E2TXpfdlJMX3kzOXpCajVSVTRSV2VzQXR3d2FEOUVKaE82dk80Y3BkVTlSdWRVRU9nQUlBRA?oc=5",
+      "source": "London Evening Standard",
+      "date": "2026-12-22T10:37:04+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd issued warning by Espanyol over Roberto Fernandez transfer in January",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVplQWtOcnhCR0k5ZjNubWozQ1pIVGNiRkg3X2Z4NzlWb3lXdzdCQmlJS0xpM1o0TGNkdjFJRXFjWFFhNDFWckVnV0FwMWZGSUlpckFBQ0wwX1czMVJqOXdlUUFOWEo3MGZTeWxIZzdyMnM0MEh6MXZSTDZPMDNJT2tiRVBac18xU0pLc3VpVnJQTWRqeDhTekdFQTRFdmx5cG9uTm1OelRpVHVETXpISFFTTFFObU9IQkY2MzRub0VrcEJsVlVN0gHMAUFVX3lxTE1XSkFOU2dpRWVEUDQ4OU1MUFV1N0JHN3ByZjJ6WTVHaWNfQWxmbmVmeE41ZFBDc2haSUZTNzBXZ2MyRlZEY1lxcE5uM1VyUlpzUUtxX0tIbDZtM1BhZktZNmxqLW9lQUY5Q3J4RXp2aktCM0xxWGluRUQ5M3RuMTJGYl9vNTgzWF9RdkEzVnhocnh0N1FkSDlhYWVxY2k4N1JPSkg5bVRlQ3VWWUprbExrRW43THVLZVFqb0lIS0htMTFHRmZsTGcxWFJaSg?oc=5",
+      "source": "Metro.co.uk",
+      "date": "2026-12-22T10:15:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man United transfer news: Boca Juniors' Facundo Herrera could be English club's new defensive star",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVC1NcTJoR3JzOFNfbWhwTnFmd3hfMU9USkt4WFE5X0pEQVRNMlRwREU0ZUstSnpUZEVmeWFjdDcwODJRVHlwUG5ycDBSMGdPaXo4SXFKN1pqS2M0Y0JvalQ2NzE5cEpNUGhwTTNRNEV1TXp2ZHd0Z09iLXBoNEFFR3Z4WHFleWJRS3kyTjdubkp1TVVzNGFBb2RxcmZtUTEteDZZcW9JT0tjMDNoeDl0U1VDYUNrRnNpY3MzWTZ4STk?oc=5",
+      "source": "Sports Mole",
+      "date": "2026-12-22T10:11:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "PSG、シュヴァリエが今冬の退団を望む中でコベルに照準か",
+      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNdzlhbWQ3Z1Vpa1JPc1FHdGYzQ21yYTJBQklGeHNEUS1vQ3FLZHJFakltd21GMUJYNUdUV0lVd2J3SVFJQjFDNnVTMWNrVXVrWHZMbDRLQkRPUkJoM3lBNFF1SXpVLWFTZzUyXy1aZmRtMjdndmZlX3VBbVhkd25sVkE0Y1hOWGVYSjlIajdKVjVNR2k5cG0zc1VydWhwMlNxVU1QRHZaR29aQzhzNFZXX2FhYjJ6enBrTkJqS1d1bkpUWXpETlZnSGkzNDJKNmNxNjJKMXB3X0tsWW16Z0ltXzVwTjQ3NmhiVENLVmx5U2M4YVlld1JRQmNCTV8tUkpmR0FiYjVZSUhJOF9BeHhwWXZUeWtfcXNPTEJwd1ZuZWZackVkUmM1UEUzYWtOa2J2YVB2ZDZhcHVDdUcwWG1UUVhRaWJtSHRYNzRveVVmZlkxVzA4TE9PSzFSUkh2VzVGc3cyQjJtVlRSTzVBci1URlRVRDlrcTgzaXFFTjFidDB4OFY4UFRUTnVJQ3hOUEdiek5idEY3NnFFWm1rWkRqRVZLSndFSHBRWENsYmZuTFJkOUZTMGJtUkg2Sy1Ocm1BVUJoQ0MxUjQtVGJ0bjY5bEhSbFFmUVVGc1BjVHln?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T10:06:54+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Paul Scholes tells Man Utd to sign football legend, 38, instead of Ollie Watkins",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3J5NUJIcG1lZWVqWXAzZ1VXLXFvclZkVDNTZjc0aWZHTzI5UkpjQi1VWklYNVZ6am5UVDkzVVo1OExSSmpZMGlQdEc4UmlBQUFobFpQaTZPN2lScHozZXlYOF85WmJvMHY1aWRIcWhzWnYwZmZKc0M2NjYzRS1aT1BJNjdOZEl4VHZreTRwcVRidHlwSmRmbkdjVWhOaWgySWNXbkNCZEtDWnUzcVliY1cta9IBuAFBVV95cUxPc0s0aThXSlVUdEF4aXNSNGFpVWxNeFZHRkstYlRVLXJPbEhRTGlvWGp5QURHMmctU2xEUF82VzNTNkV4ajY3RjRuYWlCelVtd1QyeUg1UDNfNE1zMkktMUN1Mzh6MWszYzJKUXRfU1RmYWV6UDkzZWpOeTVwSkFHNVhtWDZVbTRvT2lKQXBKSEVUTUtsSWxPdnNIOERBcTJyc2JWT21ld3hwSWN1aHNVc3FrZEFsZlpB?oc=5",
+      "source": "Metro.co.uk",
+      "date": "2026-12-22T09:49:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Neville admits ‘Leeds fans won’t like me’ after £34m Man Utd transfer claim",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVjl1djEwN19ZVy1jbmg1RF9ZOUJ1eFAwLXdFdmd0NHl5NW5FM3dVcW5VNVRzOUFLbEVMRURFTDRFTnFIZ1ZaZ1loWHU2XzAtUjdYRlJXUTJvZDhDb3RPbVVRNl9Fb2VvNk96TnUwQnViWmx0THg5UUVSR05pUXFlN213cEhteGV5QmlWNnhoQ1FOcldzNzY0Z0VCa1hMT1Q4Nk1RWmNlUWNrcDBVRkRIUnAwSWtUdDBrZFFNVWFpc1ktTWdKVVBj?oc=5",
+      "source": "Yorkshire Evening Post",
+      "date": "2026-12-22T09:13:00+00:00",
+      "price_jpy": "約70億円"
+    },
+    {
+      "title": "Victor Osimhen's Man Utd transfer 'dream' confirmed",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUh1cUFxREp2UTAyYV9sWUxraHJhYlA4NFRlLUpELVpYN29hTFptVkxaS290WXlpMlRQV2gyRGxWMVNNZDh6SE9IcmI4a1hyZXl0ZmRSc0t6RV9XMU5vY1V0dXRfakkyLU1tc0ZmSmJrb3Q2Z09ZeWZhT3VMTlBhVExTX3VUZ2hJbzhWNTdvQjJNN1JlY0l5T1lUUWtOcTFLSWthVjJPV2k3YUVEcEFlTmpoVnY3QUZkMlI1OWhfZnZLbVZwZU50Qy1BTkdhYzQ4ekxYbWNDcXdzTEk?oc=5",
+      "source": "FootballTransfers.com",
+      "date": "2026-12-22T09:08:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Gary Neville and Jamie Carragher agree on 'ridiculous' Man United transfer suggestion",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHdWajdpTGVOMlp4dlZLTmlsaElwSURHcm10RUVINXIteWJPS2RUaW1ndFoySUlPTm1jTGI1WHpNRHZWZy16aE1yTzQ0cDFvbWlaVzg2UU56aTJiZC0yZ09UUzZlRUtaV1RYMXptUjhfZUNaWkhBLUdRQ2R1b0ZfX3F3bW12QTNWZEtSOEFhYUFIT1djdzJrYXBUWG9qcm5xWUhjWjdvVGhoM2tkbGRkYTVhMU9ILUVDYjh2ODhVTkXSAcYBQVVfeXFMTWhwNndYQlF2U0VwUF9KN1ZNSW1JTnZRMlgtamJtM1lxVlpacnlfc3daVGUxSWg1YW9YZEtXaEZ5eGlFcGtRV0VDeldndGFfUDJfQ3B1NGRpZ3JVOHVOTnF2b19Jd0V6ZUtTYmhuZ0ZjdjhyWmdlWk5FemhyNnk1aWF6Yk9mVEQ0T2huUFg0Z29vSnVpQUN6TlZPMFJXSHF4UDJ0SzNualJXQk0yRjhtUGp3WTJqOVcxV0Vjb05jSDNiRDNGQ0ZR?oc=5",
+      "source": "Manchester Evening News",
+      "date": "2026-12-22T08:53:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "マンU、ドイツ代表DF獲得は「極めて難しい」。その難しさとは？ ドルトムントが求める123億円の意味【週刊ディーンスターク】",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMmNTT1FKSEFrSWpKTUtQVkprellTVmdxMGhxR2RVMUROUTBmQmtpNl9IR1pYdndPSFJMNnlDMmNoTEQyWDNoRTRjaTg5WjJfd3BvR3pjRE5GYTg4aVJNR0RWbGk?oc=5",
+      "source": "フットボールチャンネル",
+      "date": "2026-12-22T08:47:48+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd's stunning starting XI after January window with £229m transfers approved",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRGxGNDdhb3dDbXpDRTRNM3hhNGd2cTYwWWZIdUx0azNXZU4tSnNtQnpBU1FZdlNldGRZdUNJRHBmYWRhenh3bVVXX1VVV0w3OFE0UVlQYWxtSld0OGFKUGQ4NHNKRlRwbk5NUUxMS00xYVlDOWlfNHZUMHcxSEVoaktRdU9kV0Q1VXfSAY8BQVVfeXFMTUVsVFhlSFhYbXNjbkQ0RDUyQnE0bUMyaHgwZU9tYnRaSG45R3hfcEZObHFqOGRxdWR5eVBUckxZRnhsQnptcnRVVGJZZTl4OHBnZXh4Z0VwZWROQjdjcl9kci0tWnh0OExyQmFDeGl1akd4TGx5TWI0TzU0aDUzY3dqdXREaUo0RUg0WThnekE?oc=5",
+      "source": "The Mirror",
+      "date": "2026-12-22T08:32:19+00:00",
+      "price_jpy": "約473億円"
+    },
+    {
+      "title": "「プレミアリーグ復帰に興味はない」オリー・ワトキンスがマンチェスター・ユナイテッド移籍報道に言及、アル・ヒラル残留の意思を明言",
+      "url": "https://news.google.com/rss/articles/CBMi6wZBVV95cUxQTnFrWTh1aEpYUXBtcTRIdmg0QXhZVWpaZ0lINFRrTERSLV9xa1FlZVVnTmhUZkNwaEpGc18tY2FTMVZmbkp6eVM2Q1pCdnZpNGZndWtGT0VlalRsVFhOYXQ3VnBKSDhzbWo4b1lueFZRYUM5RXhiZXNib2pCVVUtbVFXLThRdzhTOEEtVTc4X2JHTlpCcmRIVTBMXzNRMlI4Mmx1cDBNY2ZaQmR2ODBMTndyWDlaY0FMMTJFY2RiTm1Wa1dLRkRVWGdIX0d0VjlseHRSVmZUZkpVMGdLWHl0SV9tQVlwOVpQRGhWWkxNanFLZF93UTlmS2xoaEVyay0wSk92azczSGVpTTlCc0ZMYy1ubHFET1dvRHFib2VDRV8yVnFTT1RrbEQtVFE1SU4zUG5reWhRZVVSQ2tBd0dQbU9JNTJoRVVYajN2T1J6dVlKNGFGWFEycXAycEI3TlNsQlZIQnVid0dvd2EyZmh1dnpLa1ZBZ0p0azl1MWpDUEdIVjQ0UUozN2txanItYnVUbUdGM2ZaclUtNkkwVEFDeEktSURLTC1lWjZFc3IwMXVmMEtHbDdVV213RG9WVzUxaThseEJ2Ml9mdmVVTGpKNHB6MjdOYUdxNF9uSE1sQ19zTkRLNlR1Y2pQalhTUUVlcUxVNGQ5dkFPZ1MwZzRuTFBVVW5pblNMc3hmNmJVaENPREJpYXdKMTV0NDBBN3dyYXV3ZXRGVTJwbl85eXdBVjhKeU0zT1dRYW1lQmZxVXJkRkxmT2tKaGVVdW9MNm1scTBNT2FNcWRTX09YQjlXemhKN2JYUlllUlJsRG5MMnd4VkthZ2psRzlwVDRIVndCajJlY3RZUmlPdmFmNW16M2lXS19qVUJOSm1HOHo2bWlaY19sRklhMTFkeG9HcERpdTRLbnBEWEN3clBCWVRKdWdsUE4zS0hWdDBvemFBMzZGbFFKSy10eUtxNHQ5VDNqWHZzN1VEUmpOSHU3UThqVFlmaFkyQUo1T1l2X19lR0k1YVAzblhwcEtTN2VuU05MUUZmYzFsWldmUnRzSG5DT1BkUXJlOWhxYVJuQV9PTFF6aGM4WUZETGpVUVVRTDYxQVdwWGN6REg5ZXlGVmw1R0h3blgwdnBUUFpFdUJUYzZ2WmlkUDJaOTcxSQ?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-22T07:46:06+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd boss Mauricio Pochettino 'eyeing January transfer swoop for Spain international in bid to beat relegation'",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlBaWTBHNTlhcm56a2FGWWVtVEZmYmwybm83cXJCaFFCVzVfX2cwU2gyTEpqM28tWDhudUp2ekNjWF9BQnlqeFU4a1AxUTI4NVh3UXI2UmJVeW4xZkl5Zi1nQS1tRGVZSWUyQVBwMDVQOHFSd1FVQlNKYkpFSW9iX1FmaEZ0ZFotdDdrQ3VnUEFZd1FVNFE?oc=5",
+      "source": "The Sun",
+      "date": "2026-12-22T07:04:00+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Ian Wright pinpoints Man Utd transfer that can secure Premier League survival",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcndmM1RVU2Y1N3IzVERCa1NlS0hidDRCZmVVX3VOUzQ4cXE2cGxPME1OaU5DcXRFYmxxOFUwZ0dYaE9hZXVRVDRNbXI5Y01DVWdjUXFnSEJlQVVaVW1FX2JZekl4Vy1WRloydUlXNHlHbVJhUjZQMnBvY0ZoT3ZvT1VsT01iZVh6OFJnLW10alRlZUFtWXVJdA?oc=5",
+      "source": "Football365",
+      "date": "2026-12-22T06:57:46+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "How Man United could line up after January as green light given for transfers worth £229m",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY002TjctUDM1OTBoLWMwdmplTTEtNXMxRlBrZXZORHNycE9OYUd2OGZUUnZFdFR6dExpdE10OWJFZ0dBSGVQX0d5WExMcVY1aXRLWXFqRGFjQU4yVE1YRThHRXJzdDZFaFlyUlFDWU1Qd1hDVlBOcm5CbjhPQkdwWm5icllEc0E3NHlDNmdsZGFRZWZGc1FZTXhfVmNmekxqSHhraEhmLVFpaWdXRUhIN2owajYyS2tPVDV0ONIBwgFBVV95cUxPN1NfUVdiUG1LZ1JfTUpzOG1YRUhpMUpPNXRTblRhRmlrSlczeU11a2RfeUF4WmU4eFZROWdqWWN6SVJ5QTFQVi1YeXJTSzE0MHZWSjFQNVQ3TmFjWmpqMGlPMEIxc0NSUEFPLTlnZzR3QnNwSkhvNU1uZDJ3RFRuOTc0STl1dlhzTnFhbThCbVdjclEzTFlZTDk3aWM5TWdVSUx4QjRIVzQyN19ZVGZaWjV0MmlIMlZfRGdiS3pvMDdwUQ?oc=5",
+      "source": "Manchester Evening News",
+      "date": "2026-12-22T06:00:00+00:00",
+      "price_jpy": "約473億円"
+    },
     {
       "title": "Transfer news LIVE: Arsenal make Nusa breakthrough; two Man Utd deals",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObTNlMWF1Vi01WlduSGt2X0d2OU1uSG5sV3FFbXg2bEpRTjdLYlBfV1BSbDI1eWE2QTNPelcyZ0p2ZF9Jd1FpQnRsc3dRbFhlWFg0YktOUndpWWJBNnREU3psU1MwcG16N2ZHUWZjeGFCUHlocUZRQk1fdm5jaFc5NlFSRmg3bVNqMGp2MTh1aWxOblRaWGhEeWV4MFI3ZjRrVDBHbWFFMFNPYVR2ck1LQ0pPVWtRZllzQ0RNTWFtV2xfZUJhUHNUcg?oc=5",
@@ -49,13 +581,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUVtSUdlOUVmVTNzd2dqYUwzTXJpZ2t1ZXo1NFd4OFAtV0pFbzMwOW5jRjJDTDVob1BZR25lNDdpMEdPODdNOXBnbi16T0xaUHNwQ0dnZlU3SFZteVB6NWRNSHh3UFpBZk0wbHJsMXhuTlU0X0paMGpQVUNhMk45UVVOVzJqaFZlSHQ5dGo1NnhIbU5WeW5SQVBSejNtZkRhaEtpTFlsZFRjRkVxOWdlMHJB?oc=5",
       "source": "TEAMtalk",
       "date": "2026-12-21T22:53:33+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd suffer transfer blow as Watkins speaks out on January links",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWG9xN3hVSjFUMUgyN1JSLW1EbDNFTUYxZDNJSktsclh3UmRMeHZMUEdtTXlFNWRaYWlETlR5dnAzbFFBbzF1TlMtMVpqSXdLSE9jaTFDTnNmOVZxTmxoSFlpRlVnVjIzN3AxbGJLSl91ZnpvRHl2a19PeHdRZXREdVMxQjViZTlZZmNPY0xBY0I?oc=5",
-      "source": "London Evening Standard",
-      "date": "2026-12-21T22:47:17+00:00",
       "price_jpy": null
     },
     {
@@ -192,6 +717,13 @@
       "price_jpy": null
     },
     {
+      "title": "Man Utd suffer transfer blow as Watkins speaks out on January links",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWG9xN3hVSjFUMUgyN1JSLW1EbDNFTUYxZDNJSktsclh3UmRMeHZMUEdtTXlFNWRaYWlETlR5dnAzbFFBbzF1TlMtMVpqSXdLSE9jaTFDTnNmOVZxTmxoSFlpRlVnVjIzN3AxbGJLSl91ZnpvRHl2a19PeHdRZXREdVMxQjViZTlZZmNPY0xBY0I?oc=5",
+      "source": "London Evening Standard",
+      "date": "2026-12-21T18:22:29+00:00",
+      "price_jpy": null
+    },
+    {
       "title": "Al-Hilal reach decision on selling Ollie Watkins to Man Utd in January transfer window",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWjY5MXJfOTlIcFgtV25VamhvM0VCUHZFcWlnRmpxVkpfYW5pQmhwOFctbnNGTTJlWkpfTHNyalJ5ZzBNdG15MWZXTXU1OEpFcnVXaG1URl81QlN4VFJFTkNrcWhPWnBuS2RDek5SaThIN2RpX1JxLS1Gdk9uZElVX18yLWc4ZmwtOEJDUU81LUExZzA2M3FSUkhQcDRDc0dHUjhn?oc=5",
       "source": "TEAMtalk",
@@ -255,6 +787,13 @@
       "price_jpy": null
     },
     {
+      "title": "Man Utd transfer news: Mauricio Pochettino told to hijack £100m Chelsea deal for perfect star",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSU4xcW9aVEVJdEM2bkxiYzZ3aXZBVm16SkVQNkllZ3ByaGZfUU1YVkVDNGozS0J5R3lpYl9RZ253cGFKTHlaRjdDeGpURHREbTRuSTZ5RUNhb0JleExmZWtMS0xTQjlrbGI5SVNHSk5NdUJQcWJQRjBmXzZsdGlkOFRKYWFxZkFnN0gxbEFvREE1dEdlSnFPZUp5RzktVUJ0WjZUQXdIM3EzODl2WXNXU0VXSlpYNEdhUlRkTw?oc=5",
+      "source": "TEAMtalk",
+      "date": "2026-12-21T15:45:29+00:00",
+      "price_jpy": "約207億円"
+    },
+    {
       "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRjZUemhHSGZVc0hxQjZOMUdNaDRtM20wbzJfZ1dfV3hTZ3ZiSkZsRXNoZUlJUWRKaWFCVTNQckNnMEp6am94bXFVWkU1QmFManloOEp4WkN1Qm81UnVfVVpCb2Z3SVgtSWZVRUdXQW9VckFrTF9TdDBUX1d1T2F1aUI3ZmtZaWNHRF8tZklveUE0MWRqTTB3bTEtX251eS1NMG9kcG1TTFo4UnhzcVB3WW9obnJTUFVqdXd3aQ?oc=5",
       "source": "The Guardian",
@@ -276,10 +815,10 @@
       "price_jpy": null
     },
     {
-      "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanF1d3pMQi1iamZjUzBnQ2Z1cUVZY1BDYlRlSkJfNmZOSTNNQ1Fnckxzc0RqTWF0LXNrVDhvZDR5cWoyREFYaVVvSmJvRGRIYWJReFE5RnhZT2xrYmZoZGh5VVBnVmdjTU92UXo0cXhxUU5CcmtKSVF0dnNsVnRsTnFOQk5VQlZyNDZlUE1ZaHZya1FkbkFoNVhYbkJEUFhuYzgyS0V4bmw3enQzNDFPMVJB?oc=5",
-      "source": "Football365",
-      "date": "2026-12-21T15:00:11+00:00",
+      "title": "Man Utd make move to sign striker who guarantees a goal every two games",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWxLZkxIZDNEaEFoQU9yalNDMkZIUWFyTlZ0OERoZkd6aHVoRWRld2lGTTRja0VpX1RmTUg4Z2lYV01acWxONGtwYTZ5WkFZZmQzNEY2SVozcGU5T3VOb2tBeFRHODNvd2dRQ2JiTm9QTnFpMDNDMlp5TFNSRVA1U053QlhQTEw5OVBzZmJGdHZyUnUxaVJoREQtNkVzRnJ1bWV4Zy0xOEw?oc=5",
+      "source": "TEAMtalk",
+      "date": "2026-12-21T14:57:29+00:00",
       "price_jpy": null
     },
     {
@@ -299,6 +838,13 @@
     {
       "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01Ylh5eTJ6STFpdkhhRGZmbTFLNzdGY0MxUG1LRm0zcUxqa3UwYnNTY09VWnhsZWphM1RYSzdxWThORDd3UGF4eFhQQTN5MmpzMmpURURVLXNxa0pia3JDekZ4bG5icWRP?oc=5",
+      "source": "BBC",
+      "date": "2026-12-21T14:11:18+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xWUNBOGdXaEp4NmxlV2ROQTVEdncwZk5EQ0U4aFljSmJJdm1yd3lEek1EejJJd1M0RElYODEwRm51U3g3UUNDZEVOTTJuV1ZkdmRDRTN0Rk53OG5RX1BsMFl4VlZjdlZxdW5J?oc=5",
       "source": "BBC",
       "date": "2026-12-21T14:11:18+00:00",
       "price_jpy": null
@@ -423,13 +969,6 @@
       "price_jpy": null
     },
     {
-      "title": "Ian Wright pinpoints Man Utd transfer that can secure Premier League survival",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcndmM1RVU2Y1N3IzVERCa1NlS0hidDRCZmVVX3VOUzQ4cXE2cGxPME1OaU5DcXRFYmxxOFUwZ0dYaE9hZXVRVDRNbXI5Y01DVWdjUXFnSEJlQVVaVW1FX2JZekl4Vy1WRloydUlXNHlHbVJhUjZQMnBvY0ZoT3ZvT1VsT01iZVh6OFJnLW10alRlZUFtWXVJdA?oc=5",
-      "source": "Football365",
-      "date": "2026-12-21T09:08:17+00:00",
-      "price_jpy": null
-    },
-    {
       "title": "Liverpool set to embarrass Manchester United with sudden transfer",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGNFUjFPUUVmVEJUMFVnYWtnaFZCSFNiRHRtQ1FJS2JHMEI0U19QVkRUQ3JzaGh0MWpTdU9VdEhxRFBIa21zN1k5cjVkLTJ6bExEanJFUGZKQm1XYzZlMjRDZk9WNE96QUx4enNTSkx0b1VobVVESS1BTUxzNmVrOUhrdUx2Y0hEUi1DZG13UEo0RzRDYmhoMENuVFVob1dRMlkzQU1IZjl6cERfcldNZjk3SWZmUQ?oc=5",
       "source": "Anfield Watch",
@@ -448,6 +987,13 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUlZT21xSTJxOHJEMTJDUUZSeXJjdWRGQlowYmttblYxeEg3eFktVWs3bEFhZzRFekZSOTRMRTBUU2FscF9KUGRNUEJJSHVqc3V6N19LM3dwUWhZdGZFTDdYaWJfcEV6NEp0YVZqS1RPV201TXpFT3djcnl3cXh1Ry1PSnR5SGxianNfTl9R?oc=5",
       "source": "Football365",
       "date": "2026-12-21T08:11:19+00:00",
+      "price_jpy": null
+    },
+    {
+      "title": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window - Paper Talk",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWE4xMjZUODFYdGtHdkJMb0puaEZLODNXbHE2RWFWVERpLXUtcGh0MVNUNGYzN0hMZ20tYkZsNlVUbER2RDRFY2lXT09uOXEwOUZZcUF5d0pQMENyWHBZUUdrZXJUZVkwSm1WTS10RFF0OHpqLUZIajRVMXpIU09Eb2t4ZWxfckVoWFdwWEtkWDZPUHVPeElnMEVqTDU2RW1fQ3FSZTUyeDYwOXBvVmdhTUFvek9YTUhmZ0R1WnpZYy1sYjdqb09lRjAyd0VVeHNaM3FFdkxZU3ROcGlvdUgyMlVVVHdEdjVwYmsyZ3lFcmRtSy1tVFVNZS1pNV8?oc=5",
+      "source": "Sky Sports",
+      "date": "2026-12-21T08:00:00+00:00",
       "price_jpy": null
     },
     {
@@ -759,6 +1305,13 @@
       "price_jpy": null
     },
     {
+      "title": "バイエルン、ケインの代役にマンチェスター・ユナイテッドFWザークツィーの獲得を検討か",
+      "url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxORFJvZWtkRGpfOTdxUk42NHZpMU1jaFprRl9vRDN3WENGY3RIaTVuY0hHeExIV0ZRN0xuNElPT2JFemYtamRBNndGazVzWlBSc19oUnhjUWhQRFZveVNnM2dHdkJfZzVwWHQ2WnRiQ2VoaUNhV3RIQ1E5X09WMmJPN293NWF5YjhFem1Oc1BHWmJ0TVR4TXFEdDVDVzVCV1hXenFPSzIzbXdPRDVKSDUzQU5oelItYTRxbEd3dVVMc2FtejFBODVUSnNIVElJbHRMOGFaZG1VUktwZTlhQzgtczR6ME5vaTM0cjN4eDJOWGpRMGQ5X01JY3RucWhaUzRYNjF1LUVJd2h5SGNVZVVhY0k3N3Y0a08tZ2RlR3dKUzdBelZZQjM3cUhvYk1pVnI4LUZwRjdKbnJRaDhrR1g1Z0YwenoxQjlyRWVRZlNrX3h0STBycEFycENlaWdnNFQ2UGJ4Mm1CdDdKdmtoMXJaS2I3ZFpkLWVYMnlkc2praFB5UFlVU3V0YTRwRWJhSDBuT2h2YThNeFFQb0lVOXRqa1lNZHRMU2xzQms1OEVBR3FyMkZoQy1mcl9Xdk9iM1ZjUXQzclhLdHY0SU9qWWVJUlRYdG83TV8zYTlPcDdRRWRGSHRJejZBZFA2OG42Q1JKUkdWbjZiRU40eGM2TUVob1pYT0wzOWNYZHEyMGVkUVBlZ0trd3c4VUlkTnVVMkpnODN3UHVWTnpPZjlISV8xT09RSWtHMmhtRjVmdjRLNE53N1JlMi1BSG54R1dBYlUzZEFSMTBOMVUtYVpCMHg3S0l1QW9CaG4tY1IxNWpQNkZwMWViY3I3Y25R?oc=5",
+      "source": "Goal.com",
+      "date": "2026-12-20T06:49:49+00:00",
+      "price_jpy": null
+    },
+    {
       "title": "Man Utd's January signings need 'mentality for a relegation battle'",
       "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
@@ -843,570 +1396,17 @@
       "price_jpy": null
     },
     {
+      "title": "プレミアリーグ｜試合日程・結果・順位表・得点ランキング・日本人選手・移籍情報【2026/27】",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12ZWZhellIcGd5blhQTXlaazZBRFRpdFlwNEEyRHVpQ1VfVWRrc0pCRFlobG9PWDBpeTFWc0pvMFdTa1JCNlQ1bFh2TkRYUEtfU2pBdVlheDE5QW13Vm9ydUNlaw?oc=5",
+      "source": "フットボールチャンネル",
+      "date": "2026-12-19T21:40:00+00:00",
+      "price_jpy": null
+    },
+    {
       "title": "Man Utd used to poach Arsenal's best players - now they should target fourth-choice outcast",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0xNT2hjMVJMcUNvOVJrMWRiaVpzbTZGLTBrdUFybEZGMDZ0YWQ3RWN6MlpKejB6ekk2VnJZZHYwZE1BZ1JIUVA2ckxWaVhhNGI4NmxPWEJTbGlhVUR4UElfZ1FIajVwUExHaGtzS0NscXdvVHBzVEFwelFqamlsQjZGUmViUFIweWtrb1pBd1F0VjhiSURuMUl1a9IBoAFBVV95cUxNMjUtLUFtR0Z1aVdrNkdNaG1MZHF4Z2hXQXBUWm9tT1VhQzZSb0VjV2hnRVN0QTZWNEpuXzl2RmJTWXNDU0pGRUNacHJIQmdzdVlwdlUtMU5sUnRFdjBNOXg2azRfMjBmYzRlRVBvTVhxRG94U3lHdVZLNDJjLTZvMC1LMnN0aDJ4RjY2TkphQmJibGVSUHdKZWU4dWg4d2w3?oc=5",
       "source": "The Mirror",
       "date": "2026-12-19T20:31:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-      "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
-      "source": "The Guardian",
-      "date": "2026-12-19T20:00:45+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0tQdEVIUVlVZjJlWDVjdkNUdmNZTHlZOWhIZU9meGhnblFlSExMTW1waWxCLURWMWZINVpXQUNqQ3Y1bFMtekdJZ2x6d0ZOa3RiaFRITjZiN1N5TWJNVkk2dE9HaEoxNEpOV2JzQUJqYktsT1c4XzFmdU55MnFIb0paaGc0NFp4THIzWVZTSUxSMmJ1djF3T3NB?oc=5",
-      "source": "GiveMeSport",
-      "date": "2026-12-19T18:40:26+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd reach decision on signing Real Madrid academy graduate in January",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSjFkUkZTN3FLTWFMRTF0VW4wUFl5eGxWQ3BYWUc5R3c4UTZibmZaU0tXa0lzQVcwMGttdjZxRlZpbjZtR3pyYThCUW94Z0QtVWhiMzNPNC1XQlpoUWlfSGI1X2Fva1lRNmJKQWFVODFwdS1JTHpUUXE4cG5GYlZWZzNzV0Z3MUppWF9tQW5uUTZkNkgwcWgyR1IzZTE5bXFq?oc=5",
-      "source": "TEAMtalk",
-      "date": "2026-12-19T16:32:56+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Mauricio Pochettino quietly axes forgotten Man Utd star ahead of January transfer window",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDJwajhVemNuM1lNOUhkSHNPYmhVcS1zVHhiODN6NnRvbHo2Ym10d3RnSmRoS3F0YnlPQUNtYjF3TUw3eHNrbjJqRVR4bFBsbmhYX01rZWRoZ1VxaHdzNGgzanVvNmlWbmpJb3BXTTBvWVJWU0xrNVQ0czhMZ216ZFJCbXVRTlBZY3pzZFNONkhkQdIBlwFBVV95cUxNaWxqdEprR25COG85ZkltZGc4RWE1ekFINDFPWjNRX3kzY2NEMk5GQUtPLTVldTZyV0YwazA3Ykszb1pBcEFUTjVCYmlPQ0JveFU1SlQxZG82M3pyQ3QwbEY0eEtyYU5fU09fUHNZVVdvYU5BVEMweWNnNkNuN0pEbGt4QXRjLTlsdFJnX3BlMVd6dGZqR1d3?oc=5",
-      "source": "The Mirror",
-      "date": "2026-12-19T16:22:11+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "レアル・マドリー、JJ・ガブリエル獲得でマンチェスター・ユナイテッドに数百万ポンド支払いへと英紙報道",
-      "url": "https://news.google.com/rss/articles/CBMi9AVBVV95cUxNNnJNdXlJOTU3cEdMTUJsMnoyUTVvMXRuMm1SVmxUaXNwNGR1dDFzM2xQUnlkcFdzb1VTT2pHcVVtaUh1a05FcXMwa09oWl83NVNQNmlqNnFTV2ZmS2pRcy01WGZabVZKYjlZWFIwNW1jQ1hHTDBGc2t2NFo2UzJUdERDT1lWMmlENTItMTFGUWJVeF9xTjF1bnRtcnlCWk1uek85VFU1SW44RWYxTFZHd3M2YjNzYXZUc2U5M2Z3QnRfVWF3a2tXVEw1UGhRTGxxZ3llanB5WFRXWGNPZmx0cmlWTFIwYXhGN3dVdm1abzFBNWl3U1BhYTVWRkpTWU84V0x3U3EwNXlHOXJraHdsZlRmMDVHdmhaQmsyeFUzajRqVWVrWm1PNDlQZGlBeGlXbHppLU5MeThWVDZPRjdsNXgyeDhoejZJalllVDJlTUs2dWxsOWM3VFZYVTJEcUJTR0ZfUEtQVmI5b0QydERjd2ItS01Rb25PeDVRRGx3M18wRjFEckZTVk1IZzFFYzBLbUYteWttNkgta0pzU29OanhGX0VUMXRPSTFkbVNDZXA1YldHV29qbzZpSklKNm5KSnZMSHpQWDZZZ0kzSUNROXBGbDR6RHIzSlIzNXJoYTlqTDBielg2UDFOdUZMM0s1R24yYzN2ZHBJZmd5T05SdmhPekM3ajZ6RHd1WVhLdnpNVjZSMmc0cXRMZ3R6YkVUREtmeHBfM0dPZDhMMFZSZmNSVFdRWm1scHFjcTFMejBPTldJejQ5SDQtd3hISlI0a2dBVWVSMDk4U1ROdzhtVlZfY3YtbTNsbmVhaHNvWWdCVjNOaHZ3TktteXFzZ1llcHlYalRHTTd6bUJmUzJkeE5KbFB6eG44Q1FNSTNMdGl1eEFLaUx5Mkd2dXZjc2lYbXBDaDRnX1BDcVQtTjVZSjlYSXlYVkNfVVVUUUtnRnE0cDFXWkxxMHJsWWhGTWNqX0lzVUNwbWNNLTBJSWNxY28zR3U?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-19T16:07:19+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "「この補強に僕らはなぜ絡めなかったのか」気まずい問いがマンチェスター・ユナイテッドを揺るがす | Goal.com 日本",
-      "url": "https://news.google.com/rss/articles/CBMiowdBVV95cUxQSlJGc0liUUdSRVRoTkRQOWthVm0tbGxDS2ZySnFfSW5sOTRlREsxYzdoQ2lrNkZ6Q3RmOThqZ3I3ZnY0UlRQWUtXOG1rMEFHbnh5N2N0ZnpmTXpsbW56SDJPX3o4Y2duUHdyMXVFS2ZUVGNlTXRyU1VlRjJOeHlFcnBrVml0TlRBUjNvRmZOOFpfRUpmUU1tb2hyai1LdjZaelJsNWJRYUQ2b1lRTnB3SjQzQ1FXa2pYUGpaRlYzMlZ4VDBSS2lQaXg5QlF1M1lqZ0VpQ1E5c3ZrMWhVUUVlUVpyQVVtVVQ1X3dUdDhYTFREU0wyVlpuZXFRY1ZsV2t6aUpuZkFsbE0xVDBPNzI3LWVGcm12U2RJbm9aczc1d2FpakNtdUhhVDhvY2RGRm1Eb1pQTTNzNWQyNHVESnQwMVRBeEdKY2Z2LXBrVDZhdXg0Q2JienVjb0VyR05NU0txU2NmNmgzaXRBTUpCandUTFVldGZFQkI1R1NWdDBOcUlDWWZONjBSWmpRMC05S3NIa1lZMGVhS21HTGpTOUhWNFVxSDVtMGZ4NVJYSlBEampfMWtXREo5UVVnTWVMVjByYVR4cXlCRW1YdUxEM211Y3dfaEhQZ1RnVThWa21kN0RYUDN2QUNOanhlRVd1T19qMlJucEJZS1kteGdQV3hCMnRCT0otN05qYWpBb3hvajRWbnRMWjB5UjVxSXFlbXRXS1FxQ2drOTZUaUUxVmxHN3JJRkk0OTFhTGF0SU4wUjJCenlwamw4eFhVbFBnWmVQZXNfbDNMQ01FNHZkUDd3N29XS1h0eEdjMVpJLUxaZ0RWeUhoekJvOXB5dGhfMHd0UDIyQzNnOGhyRWREQmdCTklpd0dzcDM2VHd6X0dfM0xmcmFlNUVmNDRpaElHNzBGQ29HZ2dZUF9HTHJNaWlqRUR5QnBYaXN2bjlkWG1vRkhmTExQUnoxNTlnZzlxUWY2Q2h4c0JlaFJiY0tRWTdIbG1uTDZMZVplbTAtb3Jnb2tTUTZFWFRDdXVqZDA4UEtEUkVxNG1MOXJhVDhFVkFCdXdrMlhQOXhkZ2REaHFYbGQ3a3JLRGtKeEIwcDRPUEcwcVlxNFloX1lmaXJhMXh6NE9BeXZCVTliU3hWNHZmUUpjRjAxRnB4WVpGeWlhZ3I0ZEFPQW5GaDNiZWdUWEU5dlQ3Sjk1WGQwZ3lBVG1vM0tabmgtX053LU1iWVZzOVZVb1M0?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-19T15:59:17+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "「すべてを決められるわけではない」デ・ゼルビ監督、リシャルリソンの構想外は本人の責任と主張。マンチェスター・ユナイテッド移籍も報道",
-      "url": "https://news.google.com/rss/articles/CBMimwdBVV95cUxOMDJ1bEd4TDFGaDdYR2tKNm96LXdYZzNiWnlGWTMyX081ZUdCMXVad1B1Q1JiVGdjSTY2SlNiUmh6TVZlMnVOTjVVc1VwRjhFNW50c054NG9zTUFYUEhEcEF1U1pZMDAwWDlRNGZaLXpNQmtBcF81U3dGaEptVHpBRGZTWlhaYk9KSmZkcEZqNGFXM3M1aFNhbFVuWEVobmIzcHJLVmdVMi03YUNtanZ4elR4WG9lZzdFWnMyZmV5UmtVUUR0S2hSc09IVVp3TXdNMlctb3E3S2VVekZTVHZ1cW9VdnhZT1ZsRTBOTEJQX0R4WU9icW5kdmxCQWRWd1F2WkxtSWF3bl9vMTExUUQyYkk4bmZ4UHRmdVZxc29tQWN2UW9yNkM0dnZxdGpJenZMdHpUZ2cteFN3V1BNNFNDeDhyOVI1TmV2SnV1OUFyY2k5enZ6cFFIbThSR3hyUUxqMkE4X2tPVWpnVkNYTF9ZampsUnFrWF80b0hNbHppa3luU2RkVEphM1Q0NVE5Z1hOc2MtaDcyX0lrWXgxX21VZmVTbnQwUTMzTDZ6cTdsUF9tQ2kzZVhpZFNsc0RsVlQtMmZvSGlWRlFpUkprRGlkYVY3OVg0U0tON3dkMXdlRjlzR3NJWU12SVUwcmd1UVp6Y1VSOW1VQl9FWlF0R1k3VXRST3otaXFUNFRnQUhIWjhoOFRyNnNKRFFua0tmRDNHc3cyNkpic3Y0WDNWcm5QeEVINjhWVWJXeW1neHp2dmJYUExyVzBjTWZ0emdqekFXSE03WjNTTnh0bkNSTG5QczA5RHpWWGswSGtkRnBUSUpqMzVVNUE1TWZQbVdKM2VTdTBERkFjbnE3YS1LTlMxeTVUMktNWWN5M0J6X0MzSlFubE9LOFQ4Mk1WNXdBaGJPWURVdGtpQzRuQnlucURNWkJHNmZhOXBWLVVtRE9rY1pVSEVfVEQyUU5lQ0tBdlBWQXp5a1RrSzNJZ0RobXNIM09WdkMybTFBZXdwWkNxLTBvR3BhTlM1bmM3SmgzbTItN3ZZYmVDclhyRWhqeUFpOWlKQVBvcHg5d2tIbTJTTXJaN0Y3SWNEZjlMZ25vYXZwQWxEVXVxQVZDVW1SZlFtbFFvZ3dXX2lCV0JHZkRDa2RNYnNaV01RdFNhOTU4TVhCbktmMzU1ODkwTW1VVlpNODFNNkpUUmJjUFNkR2Y4bDluRmhONVpTQXRkYw?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-19T15:47:54+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "『The Athletic』報道：レアル・マドリー、JJ・ガブリエル獲得目前。マンチェスター・ユナイテッドに数百万ユーロの補償金か",
-      "url": "https://news.google.com/rss/articles/CBMi2AVBVV95cUxNYUFUalpoRmo1NXZzU3piTW9idzBNUFhkSWZNX0hlLXpWaE11UEYxOHJBWU9EQnIzWlhMR09aSEd1VzFiZTEtckpzRk5MTm8yVHZKdTg2dXJ2Ymk5T21qdXVEelRCbkVPTllfbWVBTTI0RWRETVZCcGFPRWxQVV94dFFuLW5YZnRzWkRVRlBXZjROOG5WaXpnbklqWkQ4ajB5WU5kcUJLck9QLVdrVXlpYmxrRWZFd3hpUEsxSGdPMTFBSjA3YjBiUDQwZGN3NnVHNWNrajRNVXp5cWxjeVREb3dKcTkzLWdjWlA3RkRlRDJ5YzVDUkIwRjNxV1Q5eVJGc2ZMQnFWaGt1NlBCSXQ3NXc4QVE5c24tNnFnczRhVWVoNkdKaDVsM1dENmdTVXZrUEJBSE0xd1pxb1RUQWtaWEoyWXE4N0dCUXVDMmNlMDNUS09UdUxmUUFlOHlwcWYyVUVreXpEOU1TaEVQZ0duY0RCZ2hLNFNtdzJkbGVqcU15MFNBSU10UU5tb2xtUlpVTW1wUjlOTzRyYmVaZ3RNcy0zRWhRU2dhZm1Ld2pQVU5FQVNMQVozT2hCbzJsX3lhcVY3bU43WmdzVGJRUDhVWGcwajhBQURKcUV4OG9EUUN0VFNFbVI1MTEzb296MWpBenRvOHA4NGYwRFprcl9RQWdndFM3TlByNnV1WDd4aXFPbnRyTW5mWXNTSk9kVTh6ZmVEUnRLNjRLT0RxZ0pwOEVkcnlnX21JUnc1eUZGd2RaLXJiTDNQX2R2YkExbENhQUdWUVkweHBIZHBmSXB3VGt3WTZTQmVrVUtRUWFOMWZKV0oyZUpvOERWSkswSGNfeXRFUUZfUERhVDBnUFE4VjhyUFJMOUZUWjZHMkRabThYNHZGN1Nrdk1XYXloTi12X3c3UG9uaHpGWWxKWDBSajlLTFVxcmZsZGhXOTlQdENjMmtxeFJNZA?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-19T15:14:30+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "マンチェスター・ユナイテッド救済へ1月の大改革 サウジ・プロリーグとバルセロナの3選手が補強候補、放出候補も多数",
-      "url": "https://news.google.com/rss/articles/CBMisAZBVV95cUxPOUNILTcyVXQzNVQtNmE5eTZfbV9uZW5CZU9oUUYxSVlsWWhrZHZ3eDVKcnp6Smo2X09vSHAzTnZuQUFfakdqRmlCMDRKXzZhOUpMaGpuSnhOMGoxbFBwNFdoYXFORGFxaDMweWp5LVdLYWFTZkxEcGhoaE1HR3dmTk1DNTQtc201d3B5VElwTlJ3em9YQWNkT1JnVDVhbnEyNGhxSGhTS21TY0NxVkRpTTRZU1VpMnlDRHVnT0RXMzM1SnZxQ2ppdWtHUl9MaUJOUk5SelUwdXZHR3pLM2t4ZUxqMFRheEVseEt2NDB6TGxncm4xUnBNclpDMWNaM0twVUNFSnFBVjNzc09OTDh3cXhhcUFBcHY2bEh0TXY2UTZsV1BIN2IxckJablFIWWpBZW5SeFA2Z25uTFNNaC1Ua2JoVzlVckN6d2c0QllWLXM1cTBxQkY5ZUx1OE1ONXhLc3pMVlYyYlpPT2dkcE9yZDFmenZYSGRHdXU4Ymt4WldtYVpmWG1ZR200dFllem8wc0dfRGNFSlVFejlUYndUaTZFQkRGRHJvSXZRd2RHTW9PMnZHaEV0ZW4yOExGbjUwaUZqd1RTN1EzMFdENU9BenFraFFHX29icXVrcjdUaEVVMHZaUzNSRHdvc1dYZEh1V2xjZHpyMHRSZFk1OFlpTFlJZDByU1ExYVBLTzFrMm54dVpXTGx3V3RPbXU4YjdCUkJjeTFocG43Q2FCcTAxNGFpN0R0anZJSXEzbnFjel9IU1NRdFBjMFZ1eGhPNDNHQXRNOVV4VHdhQVZfVVIzNGVxWEYxbllLbzVleXhBM2hMbGk3Q3hkYW84UTVrQ3laUEEwVllURmVVS19pOUFYSFFLOFczcFJRWEJMbkhMeElLR1JMdWdYTXRLYlJVamExVE82UDhPSnd3dmZyczk3RXBMV2drU2lNdF91TTQ3Y2F5WUZycS1JcGxrNmRMOEpWNGJXcnRNN2Vjd002YnFiNFMtRXF0VUN6QUltYUNtMGZyLVZZc1N6YXNDRkZwTy1nb2N1LTBxd2prRkJqVUEwc0RBekc3dFNYM3RtdlRSbHQ?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-19T14:09:56+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Everton to torpedo Man Utd move for John Stones as David Moyes approves transfer",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQUNXdW9PMlJERzFsQlBLUUkyaUg1UlhNRV8yeENaenZtN2M3S3JULWtSVWg3MlhQb1FrcjFFQ0pHVDYyZ2xiQkd6QU5qYnRIZF9KVk1IVFFWRkZRZWNLaS1sZTA4YmFSdzNyNEo1UkpIWVBaVWE4eGV6dWhnMk03cjdNN2VnMEJMOE5EMmtpS3lnMDFGSHJxN1BXdENlenRLS1Rfb3N2RQ?oc=5",
-      "source": "Football365",
-      "date": "2026-12-19T14:02:07+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Roberto De Zerbi sends clear message to Man Utd transfer target Richarlison",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0d1NHNaTWNNVlRkaVRwdElSR0xyanVUYlJwNGNyZ0pUWUVtWmt0WXFELU9UTDUyUmlrb0ZPVG5fLXgyQVlyVGRpNXdveXBqaThBdURLdEJ0R3lJQU1RX2stSVZ1UUFPUkl2ajdYd3pCcWdPRVI4V19ua3U5R3FHYWw0WHd2Q3VlbUJxN0hPUjFxelpGMkZHd1lPcS1Jc0tlN3RfZE1Jc1hRUEQxMkdfWkxkd9IBuAFBVV95cUxPUm9TLWpKOTZ4aFN4QnhMUHVPalNCUVNFWW1MUGZqa0JhcWVWMV9RQnAxeFJOOWZpRmYzZEYyU2dBVGNTUThHaXVnQnU2TTkydDBDS0d4bXRHaWphUDhiZ1BuMzZNOVNBMUdqcEhwSlFsOEI3R19JU2VXMHRLSHRiclBjdVljTjJQYzF6aTVkaGkwaTNTWFY3RGVzeDMyZERPMnl6aFNFR3hlYlhzaEVZLWRGajJxRDl1?oc=5",
-      "source": "Metro.co.uk",
-      "date": "2026-12-19T12:58:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd: Al-Nassr will say YES to Mohamed Simakan transfer if clause amended",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1Y2OGNyVExjdlEzWjhkXzI1RXFScnUxLS1vMWpjcENkWXpmOVc0cTRvOGtndzlTeTlyVDlzRGVHS0p4OXpTWnc2eW1jRDl2Ni14Wk9xYzFXRmdVS3V1TzVOQl93UU90NHZWTTVZWWdrdW9JQjNpTzI5aXZCdkU5VXZoX2RMTzQxYWtxMmF5a2hTYVVqeGxPMElIRDVEUXVjN3NtTA?oc=5",
-      "source": "Football365",
-      "date": "2026-12-19T12:57:07+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd: Al-Nassr ready to ACCEPT Mohamed Simakan bid if slight alteration made",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc3RnU1BvQjFyc0tkb2p0Q1NjRlowT3F5bnJGcFQ3U0tCYVZWdkNRRG5keDY4d2pRMHZEakxQNjkxaWRKeC1wV2FwaUtBZXhBVDZBQjEyRjJMRmgtZ0tYZWFDWjg2VThKbVpfUGt5M2RFZjRwdG9nRllBR195ZmJSTjZkOXk1ZGNHRGpyOG9QWnRJTVZnT1dn?oc=5",
-      "source": "TEAMtalk",
-      "date": "2026-12-19T12:02:42+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Manchester United given 5 green lights for January transfer targets worth £159million",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMHFUSUlhMlZVVmZZaFFlSTF1TVRpcTc1Q2NpeGc0SGNRMnJnQzhQQ1NBMVlnNnRacm1LV0RvdzZ0b0xvNG91MUJaOElDRnRObmhIM0FBNURrLVdXOERobWtCaWY1X0tPSUQ3WXNBaG9OT2dwR3ZLdUZqR1FTTGdMTGl4WTlBNWN3c0VtUlltV0FpN3d0U0c4dXM5YWRPTlJQSHpkNUhoa1JIbEFnUWZueG5mdzlwNk1m0gG-AUFVX3lxTE9Ha3ZPeno3X0NKV1JLSUFWcXIwLThpSVVGb1F5bWNYQnptOVQ4cDlkdnd2RTktS2U1QjBSenZobElIX1Z2UUFUbTZwR0kwWDZmU1d1R0Z6c3BoMHpEWENzNTFlUHJQc3FNUjJqMVp6UnFpWTRGRGQzbG5aa0lYVDI4Y1MyRG02T0ZaLWg4OFRwbXVNWDUwRUlfSHpsSFBaTi1ETE5uSlVGTFlfY24xMF8tdDJIcmVXWEtja0VtVXc?oc=5",
-      "source": "Manchester Evening News",
-      "date": "2026-12-19T12:01:30+00:00",
-      "price_jpy": "約329億円"
-    },
-    {
-      "title": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVGxETjVqU2RwQ2J1N2o5MHliQkNSM2lLejh6TGN1UjIyTnZ3R3YyZVlQM0NBZ3dVOXF0Wk5yWHpvRl9zcmpmU2plOXRZeEhULTJuZGo3TDg2ai1SaUZObl9Md2IzUWUzNVU4LXhRWEhoeHhRZDFYb0x5T2F5dGFqZlZRWEhGZE5NTjNLdEpUSFV6bFJFM3BaQnZYU3p5OEJsMTJHS0xNbGlwbzZWM3o5a2FlUEZ1ZEtjaUIzdWxUaEdzNlcyNGMtTGE3N0FnN1pCZnk2TjBoZ1dnQUxyWUhLb0VFYWF0VC1VMDJiZQ?oc=5",
-      "source": "Sky Sports",
-      "date": "2026-12-19T12:00:10+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd transfer with Real Madrid ‘will happen’ as INEOS hit jackpot",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHZNek1JblZfNTdsSnc1bEwtSldkY1NmMURKb0t1VXJpQXVXbzV6ZThFeVJ0VVlnd0YwY2czNnVTSWVTRElmUHYxQkR4UXQxMXJoWGltUjczdDk4eS12anpoV0VIYkpoMWxrcU42YzFzZG4xWE9FZng2WHJ6bVF0RklReFF5bUZ1Rm9yWHR5V2M0bGUwV2FHM3lJRFFzbUVTSnNkLU9oVmc2SkNfVFNsNlN3?oc=5",
-      "source": "TEAMtalk",
-      "date": "2026-12-19T10:14:38+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "“I’m told…” – Fabrizio Romano responds to major Manchester United transfer rumour",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEl5dWs2blFHVDBVOG8yOWEtNGpOU2hmbm1ianlWNWNyVE9ycmdWRzB6TkhmU2lIajE3dkV6aWVXWFNqMkdOZG5GTDhWaGRSWUFNdEJwSlRZZGhvSmpHMUxsRDVKNThDenoyRkowTWF0d1h5b2pHZXpTeVh3LVh5NkZUdFVMNlRhZFJhN2FrOGl6TmoydUluenFsV0dBeEVuWUHSAacBQVVfeXFMTjhGbHZGWjdjNkdwcmRHUS1DODMzZWhCSjZaeDJ3ZmotdmYzdFVSZnhIdUtHSXkwTlZkUUljVkZJN0xqTUZfeUpVVFBGRkZKeEo0ZDFpUENISXk5SEVQRGNORks3QmNCQTl0STNWeklRMnNpcExWNUkzcGkyeHFlTFJiREROY0g4YnBzajhSdnczbFAzeEVEVmI5YWM5SWRvYzFlTnJZVmc?oc=5",
-      "source": "CaughtOffside",
-      "date": "2026-12-19T10:10:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZGNycVk2cmhzWkFodXRPT25BOFMwcmJHMGp2ODVEa3duakEwUHdwT25QemltQUVIVVJGaXREek9OR09jNDhOZEVSOHlmc2pBTENVMEJEVVJuZW91UzNGbnZBbEVUTENFSWcwUnJPeHNGMm5LNndfUHg0Qkk5dXdEWjkwdEpDYVFrWkUwOEJ4NzU3bU9CeDNUSW4xcWVKdTJi?oc=5",
-      "source": "ESPN",
-      "date": "2026-12-19T10:00:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "ラ・リーガで再起なるか？フェネルバフチェで22試合1得点の元チェルシー＆マンチェスター・Uのストライカーにバレンシア移籍の可能性",
-      "url": "https://news.google.com/rss/articles/CBMi_gZBVV95cUxON2tFdThnbjVRaUQ2RV9JUVNaRXdibmRyTDZic3RHeUNTeGdsSy0tdlFrVGpjdGp3Rl8xODhHNXA2dXRUdWg5THdHZmNDNV9lNkhHRll3RGZkYmxMSy1naEp4VWNxZjg3WEhQZ0JjeWt5cHpIN0hEdmp5V0poZmtCaGI1SG9WSHYxTkNTX0llZFpXYVlrVXJ1NXZLSzAxTVZseHp5TklmNUFPN2xtVHEyaUZoLVRKZnJ1LVA4X25SM2NWTnB6bzdJTWpldHNPdE9iV2llVm1UX2tMVjRPT2NGaVRQemtJZHlqd1BvVTZuWHFnX3hVRWFxUzRhZ3ZpXzBjUHpjMjBLdjNDYlF2NXlFMnB2eUhuTExxZTJJd3RsRVN6dnZkS0hVUEJLTEszcFgybGkzY0laZ2xnY3pwQWlHM1dfZ3pxcTV0VkxvNVd4S1VrX0xWNU5UOFZLSjhlVFd4N2ZvY0dGeWhmcVNwSGQyYWgxWWZXNjJ4STRtSmhlV2IzMElkNmtzOHRwRFJzdjdhbHcybGQtVUxwQWk3ZF9Tcmp1cThWVDNBaFhNeUctaEpHQ3lUc2JXUmFhUVlKNFpORjVod2JCUWU0MXh5WGxLbWEtak52YjMtTFY1ck1FTUdPOUhEUUdwbXlldjctRVBMNGljc2VVX2hpcDVsTkZnV2w5ZnB5NlhNdTlkZHZPOTJ5OGxWMXF1aXpfN1BFWTZGTGthZ0xLazZXT3FBelZMQjhDMHR0Ni16SlpNOUF6a2tGR0V2NUljTkdiRGktSVRqYUVmcmlhMWI1UVB1OV9QLV9OWHBpOHp0RUpsUHFTWGx1SkJYSUN1NDg4U0M2dTQwYzUzcDdhd1FDVEJoQWM5V1k0SkkybldSS09CajdkZW5wcUNDdWJxQ1JBS3VOcjRrajNhaERLSDFFT2JaLVdDcVk1bk1zS1RNeklnWVZoTnBaVXFFd2ZHQk1zUWxDeHNhdFZuWm9HbWhoNUtEdnptQ29nRTNiYnV1RV9ranNXSXExblhJTGpLMVhMYndTTGhjQ0NNLTZTdnpDNGphcWxfcE5pSzhVUFROQlh1UXBLby1nWTNzdUl6UkkwRzdSMGNnZUxvUkVSbXNsMFQzdWpLZkM3QmNaM19zYmdjN2JVdE9TV3ZJbzBpRkhvUDgzeXV6Yk9mcFloOWdpbUh2QUE?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-19T09:37:41+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "JJ Gabriel transfer fee boost as two Man United demands met and deal nearly done",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQczBqVjY0elVEcWh1anVFN1lsVUd1ZEVuRTMyanFMSGJOVjl0bTFianZmdWdmT3VSYUYyelp4eVJxMWd3SWQtMnhaYnpvVHJpUDFqbHZFbWF2c280T05WUW5zTXNLNmZCS1FjVHlmSmt5WkFWWE9MdWVoWVZyVDJIb3dMQm9DMmREUmJsWEo5RWwyRnVUekFXVDNZNmdwOGlFMWV2dkp4LWN5Zy1LNzlyetIBtgFBVV95cUxOM3V5TUZvVVVpalpLZ3ZtN0hKTVlxY3dCd0x4SjFEU2Zuck1wWVJUb0ZXWDh0dnUwRjM0S2FOV04tcVlnako5amliVER0a184d20yWnU3RUFYcVNRNlBUWkRaTEpIR3BxblJLdFNNNnBNbEtUaGpaVU9lSno1MTZ6U2J6N3ExNXd2Q1NJc3dnVGtzZ1hWYkN4QU4xdmVNLUM2aWktdUxMRXYwLU1tSy02TENvM1dNdw?oc=5",
-      "source": "Manchester Evening News",
-      "date": "2026-12-19T09:17:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "レアル・マドリードは、マンチェスター・ユナイテッドの「神童」を獲得するために数百万ポンドを費やした。",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ3haZlJyS1VXZkZVZDlpYUNEOWlsaE1RVnFSTDBJNEdDMEI4VEMxOWJWcFlINHVXODhIdkFhVXVDT21CVDUzbFBaVWMtT1AxdGt2VlJxQjc3eGw1bnBJTVg5Y2N3Uy0xcnM3U2E3ODRjNmwwbVM0LVU2WnI3Rm1mODZzSEVOYUNsMDBweGU0V2M0Zw?oc=5",
-      "source": "Vietnam.vn",
-      "date": "2026-12-19T09:05:03+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd: Al-Nassr reach decision on accepting Mohamed Simakan loan-to-buy offer",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORmxJNk5adGh6VG9LbGM4MURHUGFfbXVDVllKRVphQ2lUUjkxcVpYbjRkR0hnOUg0VnpKYV8tTnl2NEhwYnBzdWhnMlZxTU1CVkh0MXlrbjFyS1hsZi03bHVnSDQ2enhHdy1aSFJDVHdMVTRqWkRGTUpuSXN2NkhydTFHVklTcFFuTXJvS1ZXUFVOUGZ4QkNEcDAyUTNrbDhOYUFBSjd1MTBsdG9FTkE4b0VQTnVuU2xEbGc?oc=5",
-      "source": "TEAMtalk",
-      "date": "2026-12-19T08:38:37+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd transfer news: Tim Vickery talks up £23.4m midfielder signing (exclusive)",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU2JvLXVWR3F3cUpqS25ONFozREEyTENjaW5uTXhWb1J3a3F1Z1U2RHU3dnIyX2ZuSDktWU9DVzVyT09JVS13ektOVW14VjBsVGpmVjZuSG9RNU5RR3pnNjE3NDl1bHdyQVNlZEtfZUYtMWRSdk85MXZRMXllOTVjRXJQaUlUWnA2WnFQenZIMFd6SVk5LVMycXN1YjdDTEFCYkNkR1NKV3pSbnJLSE51VkxMVlREbm8xWmJ6c2ZBaEtNNy14WFBEUWpVZExCTnhJb19wQ1JIb0o?oc=5",
-      "source": "Sports Mole",
-      "date": "2026-12-19T08:13:34+00:00",
-      "price_jpy": "約48億円"
-    },
-    {
-      "title": "新天地へ？ プレミアリーグ、今冬退団が濃厚なスター選手（5）すでに構想外？ 移籍先でも輝けない元神童",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPSHAtcWR0WVVlMzlCMWREMjBwdUU5LWNMMFJJck1uMGVfUmpVQWNHQ2V4NjhzRTY4VU05T3F5Qkxkd2F1N0VRSlBrMklqMjZGMzMzTEhWMDlKUTRRQzRGOVZNak1LdndfQk94RjljXzBhNEtHZnh0dWZQYzlSNjg?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-19T07:50:01+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Arsenal told to raid Man Utd for £73.7m attacker with incredible triple marquee transfer ON",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVlyOVg3endYOEJmZ2hDYlAwTURNNDBzYTlvbnd3TUJJU1JZbEhUa1lGOENsSy1iSUV5NUEyUWY3STRSaEhnVGgxbWtwNllnX3dzLXZfbUhrejlLRVhYWGV3SGtsTURkQXpwWU1VUjNBYnZVTVhiWmFPMFRfbElULUw1M3VvNk90ZEJCLUViWmI1S3hZQWFoOU9ZSkVubzNqdjk4b0RaWDNKbjRkbUE?oc=5",
-      "source": "TEAMtalk",
-      "date": "2026-12-19T06:04:31+00:00",
-      "price_jpy": "約152億円"
-    },
-    {
-      "title": "Five Manchester United January transfers worth £159m already given thumbs up",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSzQzenJQdEJhRGZzUEZOWFRNRm4wMFZhQTVYZDhrVzFNemhTVm9KT2ZjTG4wa09ib3FmRDJGWDl3Z3djX0dYN1FyTTFZT1NFOW96MVEzX2hjT1RjTEtoUFR0SFVLQ19UcUExMnRQM3FYSVh3ZWZtYWllYTlhUjJJVF83OEkyd9IBiwFBVV95cUxNVm0yUzlQVzF4X1NCZTNZM3hidXQyTUJENkUzemJRekhXRWozTEVkWXJpQnFzTTBNQlVhN0hiNkRqay1sQ1k1NE1wMUotcVY3Nl9uMlAzWTJTekJwc2c2bi1SUUJzZGV2am95WDRFU1RhMHRyUjFQSFI1RkUybnlqbVd0dEVvTjNCUTQ0?oc=5",
-      "source": "Daily Express",
-      "date": "2026-12-19T06:00:00+00:00",
-      "price_jpy": "約329億円"
-    },
-    {
-      "title": "Three priority positions and a fight for survival: Manchester United’s January transfer plans",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONV9TUmhVSVFmVFliVTNNMFhNQjM4S2c5STFPUWlHbUVjSGdzaFJJTFdCdUJUZzlxY2xESWdfTDZldXJPem55X1JXQkFZV1o1bEh3cHpxN1pFdmhfeUY0WVpQaGs5ak9rS3RuOFN5amVnTXN3MnU4a2R1WmVsNzNjRVdNTDhpOVVpWEVHYlc2eVNFZzdPckE?oc=5",
-      "source": "football360.com.au",
-      "date": "2026-12-19T05:10:18+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd news: Glazers could be forced to sell as Bruno Fernandes transfer decision made",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSGtQc0JvNWNSc2ZRZzhzU0RZdnBnMEw0aldaSFI4OGJ5RmZ3VkloUXRZNjFGWTVBLXplTnU4Tk5vT1VLYUIwN2YzcW95M2xfMHhGQW5JRTczNk9NYXlTQjJzclVxZVVGVkVoX3pYX2pfTWc0eUpMd1hZUDdHQ1doallBZHNpeDNVNExtZm1n0gGTAUFVX3lxTE1jMTd6SlZKWUxRcVBzMEJUNWdRYS14Y0psZ1REWlh1bFJtZGJKeTN4NWRPZzY5M1pMLVJwcXJ5NWowWHZDS1ZTUGREX2haeUdIYi0wcjk1UEVRclI2NXBRNVpkZWtHV3ktbFVMeDJVbllJU1QyVGxLSEpiSU9kVks0dEpNSHNLaTJ0ZWVYaUFmcWdPOA?oc=5",
-      "source": "Daily Express",
-      "date": "2026-12-19T05:00:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Transfer budget, new staff member and pre-season plans - Man United Notebook",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVmpFdGd0V2NYUFN0MlJ6T3dRMG1UZlBGZlY2aTVyUmhaSnZmaHBjSlRldUo0RE5LeDNCTFdkbEZWeTNzaVV6bVdNc0VKNWwwdjVkVkVwbmEyblhxOURnMHFZNTk2aTF2R3hJYTJ3Wml6VDNiWUhqYlFUWVZrYkxWejEyMVR6ZmhOS3hKaFJLTjVDR1VZaUs4QU05MTc?oc=5",
-      "source": "Manchester Evening News",
-      "date": "2026-12-19T05:00:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "サウジ移籍から4カ月足らずでプレミア復帰か ワトキンス獲得をマンU、アーセナルら4クラブが検討か",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44NGl2NThtQzBGTGtKU3ZDQTRybXdyTXRENVVwX3NWWDlDenRZcVc0SG1nMkk3MzdmUEZ2N1BZYU15R3BsWGtDY2dlVWZqN3hBNllSSmVNQzMwQnFWbHRrUnlzdnNrZmZ6ZEdIeWlzc042TzlpSXM2U3V3bmpUTXM?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-19T03:12:20+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "JJ Gabriel transfer news: Manchester United and Real Madrid progressing over deal for 16-year-old forward",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTFVjRUhwLXdUd09SOVVUeXNMd2hzZlVvZUtvRXZQU0g1cEVtT21IWnc2b08ybEZyLWdyV0QwRUFRbl9VNE5hVEdFRXp4SGh5TE11Nzk3R3BfdTdka3loMDBUZWs4bnVSUTI2UHg4djNYanZaSUxweDQwX1BrMTFrNDAwQVhEdV9qX1IzZEk5MFlrWFdvbEdERmI2UkFiNnRaVXlIR0x0NEhsdjlOWHRnaUNIZVVLNmI3dUdQVGVDaDVjal9VcEc4akZRY21PeVdiU0duVmQ4b19pWVFRNnVVblRWVzJUMUFh?oc=5",
-      "source": "Sky Sports",
-      "date": "2026-12-19T02:11:34+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man United transfer briefing: The names on their radar revealed",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbTdxNFk5QVBhdHR2UE1aUC0teUtjWkdJMkkybG9jLU12cFlDS0haVklwVWk5eGdjOHRsblVDdnZ1OHYwT2x1WFZsOGV4LWlHY3dNTEtORk50c2ZvNFNtVHE5d1ZlRVNJU08ybHlMY0tjVC1YbWNVa1Y1QU9ETXh0VkNYbjJEV0d2cWxWZFRUZ0ZXcE1YNjRVYWJaZnZPdFZuNGtKMFR2MA?oc=5",
-      "source": "Daily Mail",
-      "date": "2026-12-19T02:00:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Manchester United make Bruno Fernandes transfer decision amid Bayern Munich interest",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15UjFmQ2xVeGozQjJ0elJ4MURKM05qQlFtUW9DT0RVSVpEYW5Qc3dtaUc1elZxeWZ2QmNF?oc=5",
-      "source": "Howl.link",
-      "date": "2026-12-19T01:52:06+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man United transfer news: Bayern Munich 'keen' on Mauricio Pochettino star as Red Devils respond to January interest",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORzRIOGVhVmF1UnVnRFZXSHptLXJBZVdqQnZ4d1ZraW5sX3B5Z0p6Z0dWVUFob0Z2bkYzbVhETWZJM0V3eHdCUWVzVzdodEdTNUlTSzVUSHQyU1hGQTl3ZGROelNhOE01R1VkaElWb2U5OVB0NTE5aU0tdFFLTzdWaDlEN2ZBYnh6MDNfMEd0bGZqV1hfZzF4TTNsSVVNdjJBTEpJNnA3Sjd5UzZYNmRMYkV6QVZJX3dJYWwtczVwSlhhdUlkYXRya2E1bVFwOGxmSlphNEFkM2pUUGdaejJSbFFlQzY?oc=5",
-      "source": "Sports Mole",
-      "date": "2026-12-19T01:31:19+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Transfer news LIVE: Arsenal agree Nusa deal; Man Utd in £45m talks",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYUJ1VEQwNUVBSUVwam5DNFdWa21sbmZiYXR3VDBwYk80ZzVxV2R3MVg3OXRodmxwVGRoRldyNGpzSHozX3NmTlV5T3lvbllOdmplcHFvaWtQLWtTTFBLSnoxdXMwbTRBdThvQm1OWGR4enhrYnd0THlhLTF3bUNfYjhZdC12NEpwaVJrU0Z2ZXdseTFWT054U3J1anJKVmM5V3hsZllnYXFFUjVCWnFUTUhqdl8zNkNKRWlUTzgtdmt5Q0hfbWFIWV9ybGxibThsa0tJYi1Bdw?oc=5",
-      "source": "London Evening Standard",
-      "date": "2026-12-19T00:22:55+00:00",
-      "price_jpy": "約93億円"
-    },
-    {
-      "title": "マウリシオ・ポチェッティーノ監督は、マンチェスター・ユナイテッドの1月の移籍計画について何と言ったのか？",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWElEVWFHQjh6Uk50OVUxQ0RqQXdSR0xpQUlwdnc4RThoYjVaTzFBaFVLTjZSR2dLb3NfbHFHNTJJRnJWaFV1d0JmaEgyZks1UGk1ZFh6ZWl5VmNMMF9XVmFHTUdUc0hsdjFEMGc1UmtnTWVucGw2LVZCRkswWFQtYVFFRmNYYmRwVVE0dlcxajdmQWhOUW1NVA?oc=5",
-      "source": "Vietnam.vn",
-      "date": "2026-12-19T00:10:32+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "マンUが93億円のCBに接触か 降格圏からの脱出へ。アル・ナスルDFシマカンを買い取りオプション付きレンタルで狙う",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ONjFhYjB6UnRkSDlvYkNkNDRTRU9qOUFBd1dsUGcxWlNqMlRsTEdjclNubjR2RXFadDJGaFdJZTFlc19fbGFVdU1fZEJGZVZPZE05dUNRXzZwZUc3ZjNn?oc=5",
-      "source": "ライブドアニュース",
-      "date": "2026-12-18T23:58:48+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd transfer news: United expected to bank seven-figure transfer fee for JJ Gabriel from Real Madrid",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPXzNoeUN0THBtSkpCdW5MSVc5bzctNzRHcGdZN0VTd29hUjFsUzEzRWp0WU81RmQ5ZFY5SnRGMS1ldjZZNE9ZSzdBVEpkX3pLT0RfTFJQWGRuTUFMQzZnWUluNG0tLXNqYU9VVDMwSUhxdDY1NURySnFqajVtMHJpczJ6a1N6Tk9YQnFSZmR5X2FoVlROSTRwbGNTdFJKRGdKbmE0cnlHbU1SUzM2ZE5mX0h4cjhXaVM3UEJqRGhQamJCRHQxUVRWcWZwaEJ3d2g3alQ3amNUckdsWi1oUHF6a1pYTkt1aEF2QUxMTW1aODlUR1M5ODlKUUFGTQ?oc=5",
-      "source": "Sky Sports",
-      "date": "2026-12-18T23:29:42+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "マンUが93億円のCBに接触か 降格圏からの脱出へ。アル・ナスルDFシマカンを買い取りオプション付きレンタルで狙う",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13a2VQb3FSa0N4UVhVUUFxVm1tVGptSDRuTnNzdXdoUHE3RE45X295QnJGMFRsd3llRGRzby01UWtPWUYxMTUxOV91TEVxbFY5Snp5UFR2V2FEREtlUTNDX2RDdWNvWUJfUWdDWlNqeVlGaktzSVg4YmdFekNjR2M?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-18T22:30:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Mauricio Pochettino rejects $120m Man United transfer claim amid Premier League relegation fight",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmMzMWJQU2VXRFJxUlEzT3ZQWUVtWTRCR0h5aGR0ZS1JcGZ4ek04U1BRdTFieFJKNWxpZlo0Zlpubkt2ZjNUcUJXMVpxUGs5NVJNVmEyNm9Mb2laZTdBeVNxd2hUenFRdWtDdnNMR2VxYjVqcmpsZjZhMzJWMUR3VXFQdnA5UEUzVVpRNzNDWTBUZkJhaldB?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-12-18T21:59:54+00:00",
-      "price_jpy": "約194億円"
-    },
-    {
-      "title": "Manchester United target David Raum keen on transfer with RB Leipzig handed last chance ultimatum",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdHM0MzM0S3NzY3dZbXI5WFUzV1BQVUtDT1I2WmVndWhCWkNROEhtWnJXTklxbHp0dlR3clQxUnlqREpfMVBLMk5EU2NJUVBKNVh6SVJrZHFab0NjMEdXNHJyRUc0Sm5LRkJpS0plX1pwNEtfY0NsZG43YWF5NXJCQWpyb0hVeGlqc3FzX0NFS0JKQQ?oc=5",
-      "source": "talkSPORT",
-      "date": "2026-12-18T21:57:03+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Premier League transfer LATEST: Man Utd target Mohamed Simakan, as Leeds eye Jack Rudoni",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUZKRHFQd0hDVWkteXNPbnFaYjk3cUtyMy1QY3hUUndxOGhtQ1RkRkZxUldzU25uZGxEdHpaS3JoU0Y5REZZcnVCdnd5Xzc1Y0twbTNMeEhGT2pkbEU2T2tmMGdoVVRXM2dKd0FxcDdDMnFuZWJ0UERGbTByWHRJNWp3dXNBVXh6b2xBcUd5a2x3VktTRnpnTlZLYkNaV3hhQ1lfSDg0d3JoSGZlWXF2N3NMRWlCNXB4ckFhb0FneURSdlE2T0UzM2d3VXJDSU12?oc=5",
-      "source": "Transfermarkt",
-      "date": "2026-12-18T21:31:37+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "マンチェスター・ユナイテッドの不満を受け、レアル・マドリーがJJ・ガブリエルの移籍金を増額か",
-      "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxQQXdQWTV2b2doMVZBbThJVzVzMFN0Z25VbjhzMGN0SHZZNTVEeXJ0MF9qOEdMVzdwc1FkZG9lUzIwRzRvT19lQlhUeE10aV9Wb2JmMEFUd21ZWmVmME42ZlZvS3pnMXBCeDdXQjFqVk5jb2pISjJLSkltTDJvbDltaktIZVl5YzZKdUlscXRZSlhDMm9EWWVXV1VEU3FVQWFEUk04OUV5SktUaldYblA1NXk1MFBUVktPM2FxVk53Mm51QkNWOXZCS1VJTDJRS0loTFU4bmlfdVpjbzdzekpqZFdWNHhGc3NsbmpUN1dpU2c5ZGQ4a21JOTRxMzBNOWg0aDQwNWdXOW13ekZJMDFjWXkwTUhxUmhmTVlnNDY3V2ZPbmREcEw2VUcyUTJJSlpQMWEzSGZaOVdBbXk0TXp4SDd5enVYNXJsd01Pd05ER05mUjhkTkNmczd3VFlJQzZON3k0MENLdTBpMEFmWWZEdHJhV3JmTkM5bWpXVnF3dWhnN0pxY054VjlfUzlabTV5bVJXTXlWRUpScU1TajkwOGM3dW1RRzZlUGhVNGQ1aFRqOUtoTVZ0XzRZMUhMZ195V3JNeVJLbXh4M2dLU2tBQ3J2X0ZWWkRWQ1d0T0ZKYnctRnlvSW9DMS11TXRqRmVWRXdsODZtQzZEWVNXUlJUWjNWTWthQWh1THlPQS1oY2RDTzVSdnB0SG1idEJadGtMTk8xOTJrRDdYUVRtMzEzRnhvRFJ1aHQtS0RfUXhvaUNGdVBSN0pyZWtVdzBfUUVpeGhZV1FmQkFlQzBlOElCMkNNeWFNVmRHWXdCWF9nQmpqcy1GRThLVnk1TFg3MzZLZUNveHRRTVFtOXJXaFk2MkQtZEwyMUhUbFpLcHNHTVZPdlBGdmFyVzJNWUE?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-18T21:26:06+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd close to seven-figure JJ Gabriel deal as Real Madrid agree to transfer demands",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZEYtVmlUZ3JzS1h2LXBfUHA0cGNLOHBMOFlXY2tsVHB0NGxYY0JreHhmdVR6MnZScWNuUkdFR1Jyd2FBU2VUMUxGUjRNVFlMVG9oZkY2ZHJGZ2phWW4xUmNWX3JyUWI4QjJTOHRUU2JSRXhjRnlURTRyNlVfQUtYOFZUUzdjXzVjenZiWHV4dlA3cmJs0gGaAUFVX3lxTE4zc0lDLVBhanpnX28xOFdldm1Fcm54WVZHNUZXdEhTb2Vfckp4bGVjRDZVSVNYOTlQMXltU0FmSEpra2hmZ1ZveGpuZ1ZwUEs5MHlEbjNxZmJxb0JkdDRManNJQTc2SG9mYmlhQTF5UzBKME1RMWFBZlR1YlBDYmdBdzBrUkg0MDRzXzE3bHVyMWhZZThlUGs0QlE?oc=5",
-      "source": "The Mirror",
-      "date": "2026-12-18T21:05:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd: Pochettino reveals big 'promise' for January transfer window and 'priority' with next signings",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZUhCWl9mRUcwNldIQjNuY3V0Y3A3Qk5uYWJXWnUwZHZSYU5URTd6TFQyZTFKZnVlSmt0YzNRTHRNdGNXOXZEZ0p6X0lvUjAxZm1Od2RSb0NIYVMxVUJGRWJOTjAxVnNEWU1yRnNjT2VadU1hNV8yemtBNmU5eVhPdG4yTk9fT0ZiWjRiT01qRUJiS044Sm5NbXAyS2YxdThNSlhiSUlRVHBDaGkxdEtPdW5JcDZpalND?oc=5",
-      "source": "Football365",
-      "date": "2026-12-18T20:55:22+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "John Stones reacts as Man Utd plot shock January move to solve key Pochettino issue",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1lMLVE5dVl0dFBZbXlIVkRPMEl0NnQzbVdsd3lPRnlVYnpxNzNwTXF0dnlsODNYU1NXckF1TmxoMXN0ZE1iOHpEdUF6VmhUQzFvTTJlMFdaYXdpN0NKUDhKaUtDVk1fZG9ZT3lxVDdmMWktVy1vRWFWTjhlVXhlX1BVamFRUVlRTnBkNQ?oc=5",
-      "source": "TEAMtalk",
-      "date": "2026-12-18T19:57:44+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd set for cash injection to help fund £19.3m left-back signing",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTktLVnFsMjN2NzJoYVlvcU0zemFyNXpkN0Y0ekNyWU1VY3YwbU5DUjA4ejRNLVIzT1hZaTJNMi0xMW1aNDdINUFVT1piMWNla0h2TVo3ZkRCRFZuT3dwX0hkcUdVVVMtbzE4cVotOXYtRmJJUWYtaHUyWS10bXBUYXdHeU8zMy1ZMXNFc1pNdGY2QQ?oc=5",
-      "source": "London Evening Standard",
-      "date": "2026-12-18T19:49:11+00:00",
-      "price_jpy": "約40億円"
-    },
-    {
-      "title": "Romano reveals Man Utd decision on Endrick transfer after Arsenal deal is approved",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGtCZGgwdE4wcklYUENaRDR3ZGJYR0FFT2xPeFNtRktyeFY2VV9rMG5kOFpxb0d1aElwLU12U2lVMEZUUXJFTUxnOVQ3OGd0dDJBTWVvWlV3MFpJakFXMGdVejg5T2J2M05UeE9fMWEyRHZBOXdTZEdLbVlCX1FWWjA2UlB0Z0l2a2VjQnNqSng2dGVudlktbnc2UQ?oc=5",
-      "source": "Football365",
-      "date": "2026-12-18T19:21:43+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd Players 'Frustrated' By Liverpool Summer Transfer Agreement As Questions Raised",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZXBmeXpjdTVnY1lNWVFkeVpkNTVYeTBuV1dIaXNNZlJmUHNubGhaOEJJMXFzMEZBcS0za1VxVlNFaGhpQ1ZWY0p6eUpZOW1UTGtvcTV5aDFhT2hsWHB3aDNudlFZQVhzc2NmLWtzR1ZYdlpNbjMwRE0ycDlHLTJER2dnSW45Nnp6UEo3R0d5UTdoWjh1N3B4MmRGS1ppM3lobUdGZUpWVDdOVTlXMDJidTg3aENacXpMZTlyWVV3bHg3MFU?oc=5",
-      "source": "GiveMeSport",
-      "date": "2026-12-18T19:15:15+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man United news: Sir Jim Ratcliffe breaks promise as Mauricio Pochettino in transfer vow",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmVvenVCNUZmVXN2Zk9uV3ZrbGZkRkNIbG9vSnFZbnFfRXNmbWxMa2JYbzVVck04dmQ1eTJ0REh0RDI3d0N6Qi1JR2gzbHJ2akYtTW5Ta0tZYk5nODAxV3BLVzNuYVhxbjZ0T3F0VWZNUVdqajlZbGtWVElNVEs5V3JBV2tsTDQtdGhPN1FjOXYzaDFrNXRMZnFFTHh3X1Z2akJhY09VeVZuQQ?oc=5",
-      "source": "Manchester Evening News",
-      "date": "2026-12-18T19:10:59+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd transfer boost for Mateta as Crystal Palace ‘could go behind Frank’s back’ to sell",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0w5TmtUcmFCckQ5WjEtamJqb0ZZOVFwbGFuYlF5UUVWSVFnODJsMFJYMTdCcG5NLXFQSS1DRm1ucXpkVFllYUt0R1VtYV8zQ2JQMGpGOFY3R2FqOGJkaFdFOGVKYjNHV3lqYWg1dlNqd0p2ckJCQXlHaENUNTA4R19fQ1V4T0xKUEh5aVR1a1NfVFdNblRET2lCaFJzTkk?oc=5",
-      "source": "Football365",
-      "date": "2026-12-18T18:53:22+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Mauricio Pochettino reveals new Man Utd arrival ahead of transfer window opening",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQW5saDFNM2RyQ3dfUHhMS1RFaUVNQk1IRUI0N1BxSmNIS0NhM3UxYXdKN1gzYmtzNFI3S2lZT2tESU94ekZ0aktqemF1TjNkVEtpc2xsVFFEd0U3LXV5QVhzcWdvTDlERVlDRkRMMEZUeG9ZUjdrLUV5YTByaktrSHB0dEc1cVdBRFZyX1g1S0ttM2fSAZgBQVVfeXFMTnBweGNqM3BEdTRBTGNpa3pOUGtWeHFacU5oY29KaTU3Z1lFV084VHJkWDc4YmVwZWRGTXJKZ2hIYkVObUpSWG51cmNsN0NndXV6TUxaMER6V3ltdTFsLUY0d1R3Vm5USURUaXB4NS1mU2lXRlZXZU50N3kxVTJoZVFlb3NrSWFfejFmdThOTEhCMXpOX0pydEc?oc=5",
-      "source": "The Mirror",
-      "date": "2026-12-18T18:35:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd Ready To Pay Release Clause To Seal Mauricio Pochettino's First January Transfer",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWRWS0x1dmxPNkd3aXJPQ0FOc2dpWEFPelR5YW9Jc3hOMkpWNV9UMTJRTFc3N0x6NUloSlItenhxNFpjWUs0SzVQVzRQWi1XdEtzMUdvZElBOVZZQVdxaHFHalV6Qm9zd0pYYkV2RG1WMUc1UDFEOEtzOVNPZDRySE1MaGhfcjVWSEtwME50YjZ1TEdxTFl2NjRKYml5MFZrS3gwcA?oc=5",
-      "source": "GiveMeSport",
-      "date": "2026-12-18T18:15:14+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man United transfer news: Donyell Malen asking price 'revealed' ahead of winter market",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZnBNcjd3Z1hENThvV0N5OUIzdXlXOHpsajExSGdrUkxSc2thZGZqVTM0bTRZM0ZQd09yaTEtVGI3Y1J2dFhhQ25rTnhGenVibXV3WEY4SEh1c3E3VlFxaThTNTlxbFRMODUwSHpoMVZwcm1WVmprbU9TSXFDYWZvN21kYjFhS2MwZUxmSGxRS19QMlJZcEhqWVZiRXNRbEwtbG9NenFSLVhidGFZdUtNRzU1QWhVSkozYVo3SGJTakRHNVc3VnM0UUNZN0lLUHpF?oc=5",
-      "source": "Sports Mole",
-      "date": "2026-12-18T17:20:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Manchester United expected to receive seven-figure fee for JJ Gabriel from Real Madrid - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNDlNSGdUSTJGcVVPMEw1b1BqZkx1a1VqbkozTmJvUkZvN1paLWpwaDc5ZE9UbENLZlo2YU1SR2FWSmVnUDd5am45T3U2MzlBUXJhckNmM2l1YnZrak5JWWxRdUNRQlFzVkpIWkxZTFJWQUV4VG1JV2s1Vl92b1BZNENFYm1jWWcyZlUtSkRtM1U3azl6bTBWalpGWGxEZw?oc=5",
-      "source": "The New York Times",
-      "date": "2026-12-18T16:55:56+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "「100％残留する」フランク監督、マテタのマンチェスター・U移籍を否定も夏の退団は容認",
-      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNcUhodS1Nc3lQOWVtY1dZdlQtdGk3OF83dGphbUJfNEs2aVBMU1NrUU5lbUlEVHRNWWYwNjdaSWNnNXl1Q255YXpnREtXQXRsRDBmYmVsek5UTzFMOGRPTklMSTM1QlgzUFMydC1LWWt1Vkw4eTVwRF9FdDdYNnk4ektYdTFCdjhUcHBXQm5USlVtdDA5U2xjM2JKMTltaXFLTU1pcDBuYnlWb2xIOXBwWkdJUG5aUWRHMmJIN0Uyc1hvOWpOcE1McERmb21nb0V2Y0M1UE9aeXVXRGwtZEhEU0puMmtseWFYMnJvUl93WXRySXNIUmgwT3pEZnlOTTh5b2dobUdoTDJoREZuX1JweFo5V0dVc2JVRFVsVGZJZkxsalBWYXFrZ3Vzck83M0taZkdzTHhVc0I1aklYaFQxN3JpcS1FOTYyMXprZVV1dXliWTVjcGRoSUFGVmlqRnkySm9qQ0tYVmhrdGJBWU9rb1NhN0RJX3VnNUdDTVJEUXNCVkx5ejJSYVZvVkk4VGJoS3NibzFKQXgtQWQzbjYzVkRPLWZCSFV1WlVsWVRPY2VCTmFQYXJ0WmswQVc4QnZoWDV0ZXlBa05NVFFiVmFUVmpmQWpRZXRibmt3MHNoamkyNHZxNU41dWwzakxvMTJyQThXSTJ5UG0tVWtxMlNiUHR6QmJfMEhyTWlVUWl4TFFhN0RqRlR5U0dMM2pHQWsxVjV5R0RnRWRjMUU?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-18T16:23:33+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd set for huge windfall in timely transfer boost for Pochettino after £42m bid",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU2ZEamRLZk9fU3pUUkdRbjBJTm1seDFTNVFuQmRTSjQzczJEejVvb3Z3VWw5eHVKR25tM0l0enlBUkFKTFdYSDViQXROQmFTZmRDMDlNRmp4MEQ5aFdXLWxwN1ZsanBtTFpfYWp5a29ZeHVlUHB0Z2NWcTR5aDNhN2w4elB5R2VTcDZ5LVFFb1RVelhOaV9TTlF3?oc=5",
-      "source": "Football365",
-      "date": "2026-12-18T16:05:22+00:00",
-      "price_jpy": "約87億円"
-    },
-    {
-      "title": "Man Utd transfer: John Stones reaches decision on joining Red Devils after Inter Milan stint",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0c5cmtGbDZlNVh6aU9SUmpHQVBkdEprcEk4OEZYRVJFUWM1dnd4Z1RuR3lEN3poaGIwN2pzb0EwcF9jSVJTY0JBeVhnZTZXcVp4Rnk2UU9nalNXUVFGOWs5d3o2Y2pxSEVXcS1DWlNSSUpkVVloYmpRMmlWaHh5clRfQktERGktTC13bkxVX1pQeGxWLUE?oc=5",
-      "source": "Football365",
-      "date": "2026-12-18T15:13:22+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "ポチェッティーノ監督、残留争い中のマンチェスター・ユナイテッドも「世界の90％のクラブより魅力的」と主張。1月の移籍市場を前に自信",
-      "url": "https://news.google.com/rss/articles/CBMi2AZBVV95cUxQNnljQTRWcFgxZUxBLUFMRVNtbXJVZUZwUVpRSDF3TE1aZlB1WXdDVTVEcjZFVGlUaEs0S0lrdDdYaXhVQ1FUTS1WZmFFczFtRXl3Uk9pUk9lem4yRlRuMnRZeXhqZV9HcG9XaTFqTmlncjdwam5acnJrQ2lxSUU1Y1RZd21MeXBUZTI3WEFIenBVaVpBc2lCUlVDaDlLMTZBc093MzhJZW5XNWJLd0pTbkxjTm5WY0xZOUJJSlYtSFl5azFvVERTNlNYQ00xdlN3ZEVKQkk2dTRlM3puaE51RnVrT0dIcHU4S3pZa0FCMFF0SFpyazBuVUhFUlRVbU1TaE9aei1QU0hiTndvUzdVYThxREhPT0xHUVY0NGh4Ym1kaTE1VXFfaVVIOU5xa1BoV1ByNXRmbktSV1JwcDFqM1JETHVaV3F4TVduc1RBNUxuZmYxd1FzV3dQMGlpR1dQSWFuczhRTEpqUktDUy02WnpxNGo0VVVCUmsweEVEdGxkVi13d091YzhvLU5pTi1qcVk0aUJlRTU0NUJCcUNkTFBHZEhMNjlMVV9ZSmpPYlB4N2VuSmpDekxwZ2lUVlNxdTJKNzVhcHdsYzM3OEhiV3c5dGhuSkN6SGd4WW91cExDTU03M3VmZk9lSjMtNWhZa29fZWI2TmRwR0pIS2NuRWRuYk1BYUVHR3BqYzJ2WWI0RndTNEJQZWNITDFYVDg1TUdEN1EwVHBuWjd2RV93X2JpZUJ6blhNZzFkUDdwZlBvUW5aOHB2R1ZzMFBSbGxXVDVvQzJpMFRfdjhON3I5UzRucFNDcVRNT0tIQXVORVZmb21mNTZ3dFh3MlBxNDFWbllyV1BIUGxhSWwtUXNtSWZ0VTdiRWtUSUQtVGhZOF93eDd1azVJdDhYTXJzVnRYd2p2OWlIc2hDaHhOZDNiazB3SFgwUWlvakd4SGFOclVmVHp6UlFuLU5vR2ZtWkFzMk41LUhUM2l1ajF6Z0RrSl9odF83ZDFpbFNKY3lLZ3IyNWgtS3lkWUdVVHBITzNocTBSeXhrZUdmYWdWcnRZT21VR2tyT0Nkb1ZwUVRSMlhZV3lvQ1pzSjZfT01uNGVURHRCOEdxM1phSTZPMlNjTnUteDAtTjN2?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-18T15:12:03+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "アルテタ監督「マンチェスター・ユナイテッドは降格しない」、移籍市場では「このチャンスを生かしたい」",
-      "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxNVHkwUTlzY0dOT0NYQ0lVaDNnNlgxcmpaMmhzZS1hUTh5RVdMQ2JhemU4b1ZFYmQtYVlkXzdGQ2pmRUxWZE12Snk2MVg3ZlRCR0U5eEROem13bVZjdGpCMC04Z193SEppMEszSGp2TzFhaU5LTGl6R2Zja1l0QnJQQU1XdTBxMGptcmFXV3NxMEkzZ0NjOV9wTzRTZGNjekVmWXVocWhuRWtrR1JGWTI4d1pFeXEtV2JnWWZ1WENTT3RmZlFPdlFPZk93ejktV1NmUjhQODI5WnNsQm9BYl8zd0RMdDlhek52b1FYbVFZN095bGVGM0N3bnY0cTFJVjY2ZVQxUzBxZWpab3JJUEl4YVdYR2tNVXNVdTRHQTRncTNjYVVLa0tTelp4aHFPSXZaTlhsLWZYVkM4WGlTZ2steUFTN1FjckpRcmtVdTV5QU1OMlprTjBtcENuVmJHcDd5ZGlhVnUybkRhRVlId19saEktMENYX3dDdmlDbExMRURmUV9hc1NQQ1pKOHMtMmRNd0Vvb2l0TGFGblVLVHB5S1Z2MVpvN0VISjAwRE9iY2RUcU50RGx6XzNUeFlTQWJEdExjUGltQUZldlRCVTMtWE92TEdJT1VhZlVlN29odEpNeXVlMFRIOV8wY05Xa2tKdFlSbVFBTTI1dDRBOFhrSTN5ZXZHcVVBQ2VUc0RaZ0gzRjhyQkNKZVpTcTVjVkhfcXlPWWRvRW1tSk1KQVBZNUk0Z2JfOUxMV19VT3lGemFJRnB2NWR1OWN1N0k2QkxWb2VnSE5vRTJPaGY3enMwY2hBSGVqVmMxbUg0MjZoaks1Sm1YdEhNM3dSbkJ6dTlsSGdZenBIYm1XdXZqRHR0TS1pWC04bXZtTVJNaXc2dkVObHhLWEFOSkZR?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-18T14:58:40+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd interest in shock Chelsea signing CONFIRMED as Blues say yes to deal",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2JUVGtkRnF1a3VaeXhMcGIxLU5DYTY0MHdxR3poMXJXRWVsU3dMQ0xKS1lnR2VHcFg2MmpRd2FrZndJOEwyUWtfbmM5aVNibm1kVUFOVVZzTHVuNDQ0UVJZRk94Z0ozS3pvQzlOT0dyYmNqVjFOS0IyazVZamkwdk00V1U2TldXMmhKWkpwNGZkSXF0allaVjlBMG9hUQ?oc=5",
-      "source": "TEAMtalk",
-      "date": "2026-12-18T14:29:43+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man United’s transfer priority is clear but their record carries a red flag",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnRocGdaR0hfTnZZV1d5NXo3UThKWlVhUlNhS2tGdGo0azg4XzNGZDN3dGVKZ0h0Y3lYbVZvSnZ0ZzFQdzVXM0xnMlljdE5Cd21DOThXU3lVeHhKS3R3c3RfWHdzbTlYQkYwOEJ3RVhJSnhQbENnV1JPMER2MGl1WjdCYkF5ZUNjSFB5NHVrOHE0b1R3OEo4SkVJWF8wYzc3cWM4SGxxSmU0aTJkaXdsYS1najc?oc=5",
-      "source": "The Independent",
-      "date": "2026-12-18T14:17:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "降格の危機に瀕しているにもかかわらず、マンチェスター・ユナイテッドへの加入を希望する3人の選手が特定された。",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMG1NZjNtMUlJaURUeFhMdko4bTNQMkpQb1NsZTB6Wi1XS28wa0pmY1VkWjNVRlVXTllxMy02X1YzUlZRYzRRMVlVWHhTN0RYNU84cmFPYUFDN3NOZTdDWEN0NWJHVGpqS19SQl82RWxiNUI4MFZ2dHhtYjNtUm9saG8xRDBhaThnSUd0UXo5dDNzMHpfT09Z?oc=5",
-      "source": "Vietnam.vn",
-      "date": "2026-12-18T14:03:33+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd accelerate first two signings in stunning £53m double deal; both stars want to join",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkZTdTU2VXEtdWs5alRNZVE4eWFFX25PQ1VPeWwwR1Q2YXpFa0l5eWI4bHhFbjVMLXg4dUZnUjV1VHd1VHVNMk1ZNVRaNHNrYXpNSVNNRlNBSG82Y3ZUMHdDSWFjZnJQZGd4LWIza2NGbzc2ckVlYzZ1cXV5R2RoQWcwOW1Wa0dDWVlNZGpRVThxX2J0am1jOUZnNWdFSVdxY2tnQ09lZw?oc=5",
-      "source": "Football365",
-      "date": "2026-12-18T14:01:43+00:00",
-      "price_jpy": "約110億円"
-    },
-    {
-      "title": "Mauricio Pochettino shuts down £100m question with hint on Man Utd's transfer window plans",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjJ6MGY4MlpGYjJrb1NQOEVqU1dGekx5UjllQXZ0QUFIcmpqX2RET1U0azVzX2VmRHYtaHJadXBuOWtvLXdQUzNjOVVoSVZfZWRFWnpqczlFSXZtYUpSMjJLYnBYZ19ibG9WbXkzdGRZTkhDa3U4WDRiRGpZRGpnbDFIbFhJX01CbHo5TWsyeGF3am_SAZgBQVVfeXFMTXZWRnRpdmtBbHN1Y2ZDd2VFTDFRNEJPUm5POUN4WW1Od3FQd2gzVnJydkduSUpMQkpTdmZ3bExNaVZGTXI1V1FLRURwT0JNUG13N3pLQ2YtN21RaC1TRnVuLU9hRWxBQ0daWndoVFJXamVuR1ZTNzI3Q0ljVVoxUXpXLXFOOTRsd1gyQjh0S2xLcVFabHJEN20?oc=5",
-      "source": "The Mirror",
-      "date": "2026-12-18T13:55:00+00:00",
-      "price_jpy": "約207億円"
-    },
-    {
-      "title": "Pochettino makes Man United transfer demand but dismisses £100m theory",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdzY4dGR3dEk5WlRYY0hpdW9MNjZCWkJlZk5IYmxkelo1WnNPazViOVlnYU1ITTJjckx0d05jR1llYW1Ra0F2cEN4RjFPU056TzlZM0VKTGdNZlNwTDAwMEtjQzVsdjNGcWdQbGpfTUNsamlqczdETEd6b3hVUzF5TmNwTk1tTjZqcTNOSndTeVJTTVRybHhQbzQta0sya1RpS0pOZnhvdE0?oc=5",
-      "source": "talkSPORT",
-      "date": "2026-12-18T13:53:18+00:00",
-      "price_jpy": "約207億円"
-    },
-    {
-      "title": "Man Utd transfer news: Terms for Ayden Heaven departure 'emerge' as five-man January centre-back shortlist 'takes shape'",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYzNTVDFEWFpNMWlfQVhmamd2M21FRzRFU3RQdzJhQXowcHVLU2tBNjk5eDhCLWVTajNXSWxiaDl2elJ2dWsyc3M4cVFVemswVEFLenBxRU5QRUI4Mm5pZ21zSFNqOVYzRi1rUWtJME9pWTdYSkVGNFRWZWJuYUJ3R0tsVTFUZ2NDRnp4WEFNQVpXWG9HdFZUOTVyZjNWVUVtNGdzQjUyWDJ3Qzc3c1M3Tk54OHJGWVZNNzZocW1JWWthZ09JSkFOTkJwSE10Y0cwT19qdXo0NEJ2bHRDeDJsNXRtSE16UzB0NC1V?oc=5",
-      "source": "Sports Mole",
-      "date": "2026-12-18T13:16:20+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "“I want a say in Manchester United’s transfer decisions” – Mauricio Pochettino",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVRHMTRkOVlVSTZHYjI2LWVLc0pxOTRMM3lnZVR6enM5THEtcHlDdW5kdzBYUHg1RDJVYU1oUkV0SllacVh4YUJERnNWM1RUT1k3c3B2T1lEaUhpS2JWcTZqOEpmVkMzWm1lWjFGN3VkdE5OOFJlZXJXckpLcU4wNVRqSlZ5YXN2XzB3T2tKYlFHWjBlS05oYXRYSUZMNUw3bFhhWUJncU9DOTMyemFWYg?oc=5",
-      "source": "Citi Sports Online",
-      "date": "2026-12-18T13:15:36+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Sources: Man United plot move to sign player who left Man City in 2026",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGl6cTNPLVVYeV8zY1pzLUdlQ1hWaWZzeFpZSHY1OUpxYVFIS2VibWZ6UTdqM3RIRmhlTGhGMlR4Qlh4bGJULS1lQzNvN3paeFhxWWJBRW80eUtxMVV2MlBOdnRjd01MZkJFZDR6RFF1SWJQSU5WRXhZUXNROGFVMktCT3pWWHA2azd5b1d4RnBFUjFINU9lcGZvd01OaFZiZEhpS1BpcXR1bENXX3hQUTROOHlJSXRBSEMzV1ZMRQ?oc=5",
-      "source": "Football Insider",
-      "date": "2026-12-18T13:08:29+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man United head coach Mauricio Pochettino makes transfer promise ahead of major winter market for struggling Red Devils",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQclEtVzFETDhldG5iUVJvQUlZRjNIeVZvVVB2TEktdFpaaW9sWEVDaUMzZ2xYYnB5RjhwdVVDTlNHb1psVjlUdkZNVDBKSXR0MHBvekxJeXd3MlpNdklwaTNld2h1VjZVaFFZcUs4T2FfMUR0bVNNVjFBV2tMYmtXckQ3WGQxUXVxRUtLT1dFdzZ4d2djM2lrZ2ZJYW52QUl4THBKVnB5TUtnWEVGSFZiZDI0ck43Nkx1QmVrRkluSnlLSlR0U3loTWEtemdmcEJZSEc4blowNC1wdG8yMEMyNnppbnliVTZQZGNUNQ?oc=5",
-      "source": "Sports Mole",
-      "date": "2026-12-18T13:07:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "JJ・ガブリエルのレアル・マドリー移籍、来週にも決着か？ 3カ月の膠着を経てベルナベウ行きへ",
-      "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxPTWk0d2pqNnAxcXNELWNJYTRsY1o4SGczX2hTVTIzN2RwY2F2NWhFOTBDT3YzZWcwTWRNUUFVWHhLNnYxbWZ6dWE5Mk9nVkxGS1M4bFlncjBhZjk1dl91dGdxTXNxdk00YmNLc1pqQ2YwVGp1MTBhcDBjUjgxOFJOdmVhd1p2YU5YMlpGM0Q1WlZsbHNjXzFoVklPNDh0RUhhR0JBb0hVWFpJaGRhZVByd3daMHAtSHhuYkxBTHNWbmFhYkhnYzBfNnkzMDNwM2VHRUFPcVlEbTlaZ0Y2X2plMjY4ZGF2d29KMDhTY0w3Xzg4SFlYZ3FjR2tjRFlYaEkxc2dsMVZtWkxadDh0UGNwa0d5MmhRdkpiV05vMHk0N0taOVZ3T3J4OXI4eEhSN05uTlQ5Mkhmc3pGM2NtR0NaSF8yb2pObTJRYkZmTFJDNURmS1NJdlJJNk5GZEIyZXQ1Q3ZwS0NKbndQWXpZZDc1b0toS0pyTHNYMENCUWRIZ3JQeE1TOEIxaTl5a2xtUVVaV3FYbElLZWxSUkk0VVd3cUxOSVlGUHVaRUptM3pfMjlIR0lRTzJQUW1mMW5ja2JKLTRhOU9LSHVPUFBPMVVSTmp5VEZOM0gybGs5N0FMUWw0dk9VdVBNdzU0akNCYkU3VzZ6S2JvNTZVS09xc3kwV1pwRG84LVNDOGdfQmVqTnNxLTNDRXhuTXVDQUFfVHBUZWluRGdYSERZOGhKSzU1TUtoMFhZNjRib01peVE3LUhyNUhUN1k1UjlVQW10YnVLTk5kbGhMTXJnRy1waGZKMUVkQW41ekRGcUZvUHN0WS12bTQzemlETFAxUktWaHNhdWdMMkF1M3hUOHFBZU9zSEM0UG9EZw?oc=5",
-      "source": "Goal.com",
-      "date": "2026-12-18T12:52:54+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man United transfer news: Red Devils head coach Mauricio Pochettino discusses club's January plans ahead of busy window",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUHlnZWljMjJzSl9lYUdqUHVIb01EMGlWWEFGTU9MZ25IcnZucDFFaGRIeXJHei03dFhaNncxclJkaGk0bnRJeVNjcHMzdF9LZlB2VVVxUklXbzBOazVYZXhOd1NPUHBLMDJaNWJkQkNmNGFOYWVHSGNFZGVqalF6YnJyQzZrM1ZrYV8tUW9TQ2tqYU1qN0tZRzdxNF9HN2xSengtTjFyMmtpSy1oZTZkcVpxTm56QkRUQkZGdFR4dkpPVmoteE1ldDNFUzhsbHBFSG01RW5BX0JkZFZhckdRbHV3?oc=5",
-      "source": "Sports Mole",
-      "date": "2026-12-18T12:49:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd: Vivell targets £53m double RB Leipzig reunion amid Mohamed Simakan push",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdFJodFRpSFFTcGhxRE5CSW1jdTFXTEctcnJLMVB2RUgzTHFvbmswMm1IVGRMSnRqc051VU1zQ0gzVEtmT01xUVFRYWdzOHJFckM0UkVrWjFORDAzVDN3MFI5NG1QaUljaDJfNmw1RVliV08xRFdSSlRsUDdJUlgxZFVJak5iNHNxckxhaktoeVVQZGRxMVg3VFRaTkloU2didTN5T0hsaVR2VEc4UUFUdUE2dFBENlNf?oc=5",
-      "source": "TEAMtalk",
-      "date": "2026-12-18T12:47:42+00:00",
-      "price_jpy": "約110億円"
-    },
-    {
-      "title": "Man United told £80m Donyell Malen offer will be accepted",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGVfNmlyVFNldTBLR2FCLVhQeVFvNHUyVHU4b3dYb19JQVU2WmIycWwwMHhMSXBkbGJVbjNnUmcyQWJ4eF9xUEJCZkUtNnZuTy13RGJQcm5wX3FfaWt5bDJUa1JiTnk2dTZQX2hRdTBldXd2eXZnbW5IX0VfY002X2JiYVo1a0wyTGttMnNPUWdGdWpOOXFLUnAzNGVKZjNpT3FUNU1xcjZzZUZMOFE?oc=5",
-      "source": "Football Insider",
-      "date": "2026-12-18T12:45:00+00:00",
-      "price_jpy": "約165億円"
-    },
-    {
-      "title": "Pochettino insists Man Utd are still more attractive than 90% of teams as he opens up on January transfer plans",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTlPSW40UXFOSU1WVWtCR0RCWHBpSERzN0ZYaFZ6aXV3OEdxQzFudUdoNGtYNjBsbTBYX0ZMU2I2NEg2VXlSbnR2cEM5bGdWVDA4aFFXeF9MaUt3QU1PdFhPSTRLUm1mMWRPUjlaUDJOSzZxRWMxQ2w0RWk3dkFFbllRalkzNVdxLWFYSEhPWnRpSkhJSWpuRmNFSW51WklOcWttdQ?oc=5",
-      "source": "The Sun",
-      "date": "2026-12-18T12:19:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man United transfer news: LIVE updates, rumours and deals",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdWlSN3dXQlEta0xQY2NieEZmam85MndoT3NhZ3h0aXNjYm9yUFQ3X3piTkJ3Rlctd1JvbVRUQVh4QjJMc2E5UFpid2RROGxLUVk2M2VTT0VHVXdQSGJlUnBFclVxVjYtajZYUXdZekpHQVpfNkl2VVlzVUR2UTZQTHpzWDJLdW1pOUhKa1UxbmQ2R1RrWjdXWDc0WHVYNzdIenBEeWNWODJQZV92azFTYnVTSURiTVpvcDBFM1A3MmNXaEZTeThMSmdnWWoxZ0RMZVo0WXBQYV9TTW5VMjRhOG96aEtCQVNGeWRRNlY3enVST293TS1oYXFJZVRWMEhoVWt1QUVpemdSV253NXdKSmIzQktVeUFkYVZQZlNmUVN2b1huSmV6VlgyVGJzRjZD?oc=5",
-      "source": "ESPN",
-      "date": "2026-12-18T12:06:00+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Manchester United 'green lights' arrive amid 'exciting' Richarlison signing and Arsenal breakthrough",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVZhZE9nYlFkSkRIOTlxTlMtdjYyMG10bkE4NlR3UEd1TjFuOWJyc0NEMHpRSENVa2Q4a2IwNUlQVi05UFlXTWhfcWdkUVVaMWtQR0JFTzdIX2plTjBhMkViTWpBWVRNMWdvUFRWZ2JIR2Z2WUpRUWNaTHNvT21YcU5tREYtekNVN3l4YzR0TWdac2NmZk1HeEZiMzRNc0JIVERFUm05WUFubW8?oc=5",
-      "source": "Football365",
-      "date": "2026-12-18T12:03:19+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Man Utd ‘to trigger £19m release clause’ for Pochettino’s second signing",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaC1Ldk9GcVV2dGdHSmw5c0Q0RnhKaXVsR1VtMlEwcEhobEZydTh3TXlsM3RaNHNKMENVeWFRdnJDakpHRDRzVGxRSmlJNzVFcU9rdUdndTdWaTloNXZiTGt0cmNIVE5qRFZ3ckk0b213WW9YT2tRRzBEQnJJUUtKeHFzbnVMQzRtOVJIZHEzeFQ0U01mMWlWQ0VWSVdTZW0zd1VFU3d3?oc=5",
-      "source": "London Evening Standard",
-      "date": "2026-12-18T11:54:05+00:00",
-      "price_jpy": "約39億円"
-    },
-    {
-      "title": "Man Utd boss Pochettino happy with Rashford talks",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "date": "2026-12-18T11:52:33+00:00",
-      "price_jpy": null
-    },
-    {
-      "title": "Marcus Rashford: Man Utd boss Mauricio Pochettino happy after talks",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rWnVWSmRJWWV6WmRWSEN2ODRteGQ5UGVtVFhJVFlyM1R3aS1Ga1E3LWZkVFJxWk1kbW1qTnVoVkFRLUxOWXk1VHA1eEV1S0ZMcWZTZURDQzh5UnJiLUdVd3pFaW5PdkpC?oc=5",
-      "source": "BBC",
-      "date": "2026-12-18T11:37:55+00:00",
       "price_jpy": null
     }
   ]
